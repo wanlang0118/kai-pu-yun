@@ -1,0 +1,229 @@
+.products-services {
+  width: 100%;
+  padding: 120px 20px 100px;
+  background: linear-gradient(180deg, #e8f4fc 0%, #f5fafd 100%);
+  min-height: 100vh;
+}
+
+.products-services .title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.products-services .title h3 {
+  font-size: 42px;
+  font-weight: bold;
+  margin: 0;
+  color: #333;
+  display: inline-block;
+  position: relative;
+  padding-bottom: 15px;
+}
+
+
+
+.products-services .container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Tab导航 */
+.tab-nav {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.tab-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 10px;
+  margin: 0 20px;
+  text-decoration: none;
+  color: #333;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  background: rgba(255, 255, 255, 0.3);
+  min-width: 240px;
+  cursor: pointer;
+}
+
+.tab-item:hover,
+.tab-item.active {
+  background: rgba(255, 255, 255, 0.6);
+  border-color: #fff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.tab-item.active {
+  border-color: #2a82e4;
+}
+
+.tab-icon {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  margin-bottom: 18px;
+}
+
+.tab-txt {
+  font-size: 18px;
+  font-weight: 500;
+  text-align: center;
+  color: #333;
+}
+
+/* Tab内容区 */
+.tab-content {
+  position: relative;
+}
+
+.tab-panel {
+  display: none;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.tab-panel.active {
+  display: block;
+  opacity: 1;
+}
+
+.panel-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+.panel-text {
+  flex: 0 0 42%;
+  max-width: 500px;
+}
+
+.panel-text h4 {
+  font-size: 30px;
+  font-weight: bold;
+  color: #333;
+  margin: 0 0 25px 0;
+  line-height: 1.3;
+}
+
+.panel-desc {
+  font-size: 16px;
+  line-height: 2;
+  color: #666;
+  margin: 0 0 30px 0;
+}
+
+.panel-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #17a1ff;
+  font-size: 16px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.panel-btn:hover {
+  color: #2a82e4;
+}
+
+.panel-btn .arrow {
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+
+.panel-btn:hover .arrow {
+  transform: translateX(5px);
+}
+
+.panel-img {
+  flex: 0 0 55%;
+  text-align: right;
+}
+
+.panel-img img {
+  max-width: 100%;
+  max-height: 450px;
+  object-fit: contain;
+}
+
+/* 响应式设计 */
+@media (max-width: 1024px) {
+  .tab-nav {
+    flex-wrap: wrap;
+  }
+  
+  .tab-item {
+    min-width: 150px;
+    padding: 15px 20px;
+  }
+  
+  .tab-icon {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .tab-txt {
+    font-size: 14px;
+  }
+  
+  .panel-inner {
+    flex-direction: column;
+    gap: 40px;
+  }
+  
+  .panel-text {
+    flex: none;
+    max-width: 100%;
+    text-align: center;
+  }
+  
+  .panel-img {
+    flex: none;
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .products-services {
+    padding: 60px 15px 80px;
+    min-height: auto;
+  }
+  
+  .products-services .title h3 {
+    font-size: 32px;
+  }
+  
+  .tab-nav {
+    gap: 10px;
+  }
+  
+  .tab-item {
+    min-width: calc(50% - 10px);
+    padding: 15px;
+  }
+  
+  .tab-icon {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .tab-txt {
+    font-size: 13px;
+  }
+  
+  .panel-text h4 {
+    font-size: 24px;
+  }
+  
+  .panel-desc {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+}
