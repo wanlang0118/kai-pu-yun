@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import './AIIndustry.css';
+import useScrollAnimation from '../../hooks/useScrollAnimation';
 
 // SVG图标组件
 const icons = {
@@ -37,6 +38,10 @@ const icons = {
 
 const AIIndustry = ({ industries }) => {
   const [activeIndex, setActiveIndex] = useState(null);
+  
+  // 滚动动画 hooks
+  const { ref: titleRef, isVisible: titleVisible } = useScrollAnimation();
+  const { ref: cardsRef, isVisible: cardsVisible } = useScrollAnimation({ threshold: 0.15 });
 
   // 获取图标组件
   const getIcon = (iconName) => {
@@ -47,14 +52,20 @@ const AIIndustry = ({ industries }) => {
   return (
     <div className="ai-industry">
       {/* 标题 */}
-      <div className="ai-industry-title">
+      <div 
+        ref={titleRef}
+        className={`ai-industry-title scroll-fade-in ${titleVisible ? 'visible' : ''}`}
+      >
         <h3>AI+行业</h3>
       </div>
 
       {/* 卡片容器 - 无缝拼接 */}
       <div className="ai-industry-container">
         {/* 卡片列表 - 无间距 */}
-        <div className="cards-wrapper">
+        <div 
+          ref={cardsRef}
+          className={`cards-wrapper scroll-fade-in-children ${cardsVisible ? 'visible' : ''}`}
+        >
           {industries.map((item, index) => (
             <div
               key={item.id}

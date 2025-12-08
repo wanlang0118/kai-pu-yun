@@ -1,34 +1,20 @@
 .fullpage-container {
   width: 100%;
-  height: 100vh;
-  overflow: hidden;
+  min-height: 100vh;
+  overflow-y: auto;
   flex: 1;
   display: flex;
   flex-direction: column;
-}
-
-.fullpage-container.mobile {
-  overflow-y: auto;
-  height: auto;
-  min-height: 100vh;
+  scroll-behavior: smooth;
 }
 
 .fp-section {
   width: 100%;
-  min-height: 100vh;
   display: flex;
   flex-direction: column;
   position: relative;
 }
 
-.fullpage-container.mobile .fp-section {
-  min-height: auto;
-}
-
-/* Footer section 自动填充剩余空间 */
-.fullpage-container.mobile .fp-section:last-child {
-  margin-top: auto;
-}
 
 .fp-navigation {
   position: fixed;

@@ -1,47 +1,48 @@
 // Banner轮播数据
 export const banners = [
-  {
-    id: 8,
-    title: 'AIGC内容安全风控平台',
-    subtitle: '——鸠摩智',
-    description: [],
-    image: '/images/index/gi2_banner.png',
-    link: '#',
-    buttonText: '立即体验',
-  },
-  {
+    {
     id: 4,
-    title: '爱敲科技',
-    subtitle: 'AGI时代全栈AI产品服务提供商',
+    title: '智能体定制开发',
+    subtitle: '助力企业数字化转型',
     description: [],
-    image: '/images/index/gi1_banner.png',
+    image: '/images/index/1.mp4',
     link: '#',
     buttonText: '了解更多',
   },
   {
+    id: 8,
+    title: '内容安全风控平台',
+    subtitle: '保障企业信息安全',
+    description: [],
+    image: '/images/index/2.mp4',
+    link: '#',
+    buttonText: '立即体验',
+  },
+
+  {
     id: 9,
-    title: '爱敲科技开悟智核',
-    subtitle: '极致性价比的智能体一体机',
-    description: ['单机跑满血', 'FP8原生精度DS', '一站式AI生产力工具'],
-    image: '/images/index/gi6_banner.png',
+    title: '湖北工业大学协同创新中心',
+    subtitle: '创新驱动，高效发展',
+    description: [],
+    image: '/images/index/3.mp4',
     link: '#',
     buttonText: '了解更多',
   },
   {
     id: 10,
-    title: '开悟智能体中台',
+    title: '大模型智能体中台',
     subtitle: '会思考、能决策、可进化的生产力工具',
     description: [],
-    image: '/images/index/gi10_banner.png',
+    image: '/images/index/4.mp4',
     link: '#',
     buttonText: '了解更多',
   },
   {
     id: 2,
-    title: '开悟多模态内容生产',
-    subtitle: 'AIGC创意无限，引领智能创作时代',
+    title: '多模态内容生产',
+    subtitle: '创意无限，引领智能创作时代',
     description: [],
-    image: '/images/index/gi4_banner.png',
+    image: '/images/index/5.mp4',
     link: '#',
     buttonText: '立即体验',
   },
@@ -61,22 +62,22 @@ export const newsData = {
     {
       day: '01',
       month: '2025-12',
-      title: 'XXXXX',
-      description: 'XXXXX',
+      title: '发布“爱敲智脑”工业多模态大模型 2.0',
+      description: '参数量突破百亿，在复杂工业场景下的缺陷检测准确率提升至 99.8%',
       link: '#',
     },
     {
       day: '01',
       month: '2025-12',
-      title: 'XXXXX',
-      description: 'XXXXX',
+      title: '获批建设“省级人工智能重点实验室”',
+      description: '联合湖北工业大学，深化产教融合，打造中部地区AI技术研发高地',
       link: '#',
     },
     {
       day: '28',
       month: '2024-11',
-      title: 'XXXXX',
-      description: 'XXXXX',
+      title: '赋能制造业，签约多家规上企业',
+      description: '凭借自研的 CV 视觉算法，在全国人工智能创新应用大赛中斩获头筹',
       link: '#',
     },
   ],
@@ -108,28 +109,6 @@ export const multimodalAbilities = [
     title: '内容理解',
     icon: '🔍',
     items: ['意图识别', '内容审核', '合规审核', '...'],
-  },
-];
-
-// 智算产品数据
-export const smartComputingProducts = [
-  {
-    title: '多模态训推融合一体机',
-    description: '"AI算力+大模型+智慧应用"的全栈式AI一体化架构，全栈智能Agent，内置开悟大模型及工具集',
-    image: '/images/index/pic_dmt.png',
-    link: '#',
-  },
-  {
-    title: '天玑AI一体机',
-    description: '提供智算中心建设、运营、管理全生命周期服务',
-    image: '/images/index/pic_tl.png',
-    link: '#',
-  },
-  {
-    title: '云雀AI一体机',
-    description: '云边端协同，打造分布式AI计算能力',
-    image: '/images/index/pic_ys.png',
-    link: '#',
   },
 ];
 
@@ -173,45 +152,6 @@ export const productsServices = [
   },
 ];
 
-// 爱敲科技优势数据
-export const advantagesData = [
-  {
-    id: 'tech',
-    title: '技术创新能力和核心技术优势',
-    icon: 'Tech',
-  },
-  {
-    id: 'data',
-    title: '海量高质量数据资产优势',
-    icon: 'Data',
-  },
-  {
-    id: 'model',
-    title: '开悟大模型能力优势',
-    icon: 'Model',
-  },
-  {
-    id: 'security',
-    title: '专注于智能体定制开发，致力于成为企业数字化转型的首选合作伙伴。',
-    icon: 'Security',
-  },
-  {
-    id: 'training',
-    title: '丰厚经验：深度赋能烽火通信、卓尔信科等30余家行业龙头，项目案例多。',
-    icon: 'Training',
-  },
-  {
-    id: 'industry',
-    title: '顶尖团队：团队75%为硕博学历人才，融合高校科研力量与一线大厂资深工程师。',
-    icon: 'Industry',
-  },
-  {
-    id: 'computing',
-    title: '孵化于湖北省重点实验室，在制造工业数字化技术与应用湖北省工程研究中心指导下成立，已与湖北省大数据与人工智能产业学院达成深度战略合作关系。',
-    icon: 'Computing',
-  },
-];
-
 // AI+行业数据
 export const aiIndustryData = [
   {
@@ -251,86 +191,38 @@ export const aiIndustryData = [
   },
 ];
 
-// 导航菜单数据
+// 导航菜单数据 - sectionIndex 对应 FullPageScroll 中的 section 索引
+// 0: 首页轮播+新闻, 1: 核心优势, 2: 多模态大模型, 3: 产品与服务, 4: 成功案例, 5: 页脚
 export const navigationMenu = [
+
   { 
     id: 'home', 
     name: '首页', 
-    link: '/',
-  },
-  { 
-    id: 'products', 
-    name: '产品与服务', 
-    link: '/products',
-    hasSubmenu: true,
-    submenu: [
-      {
-        category: '数智内容',
-        items: [
-          { name: '智能数字内容融合管理云平台', link: '#' },
-          { name: '集约化治理平台', link: '#' },
-          { name: '网站新媒体云监管平台', link: '#' },
-        ],
-      },
-      {
-        category: '大数据云服务',
-        items: [
-          { name: '政务数据中台', link: '#' },
-          { name: '大数据云平台', link: '#' },
-        ],
-      },
-      {
-        category: '智算',
-        items: [
-          { name: '多模态训推融合一体机', link: '#' },
-          { name: '智算中心运营', link: '#' },
-        ],
-      },
-    ],
-  },
-  { 
-    id: 'solutions', 
-    name: '解决方案', 
-    link: '/solutions',
-    hasSubmenu: true,
-    submenu: [
-      {
-        category: '数智内容',
-        items: [
-          { name: '智能数字内容融合管理云平台', link: '#' },
-          { name: '集约化治理平台', link: '#' },
-          { name: '网站新媒体云监管平台', link: '#' },
-        ],
-      },
-      {
-        category: '大数据云服务',
-        items: [
-          { name: '政务数据中台', link: '#' },
-          { name: '大数据云平台', link: '#' },
-        ],
-      },
-      {
-        category: '智算',
-        items: [
-          { name: '多模态训推融合一体机', link: '#' },
-          { name: '智算中心运营', link: '#' },
-        ],
-      },
-    ],
-  },
-  { 
-    id: 'cases', 
-    name: '客户案例', 
-    link: '/cases',
-  },
-  { 
-    id: 'news', 
-    name: '新闻动态', 
-    link: '/news',
+    link: '#',
+    sectionIndex: 0,
   },
   { 
     id: 'about', 
     name: '关于我们', 
-    link: '/about',
+    link: '#',
+    sectionIndex: 1,
+  },
+  { 
+    id: 'products', 
+    name: '产品服务', 
+    link: '#',
+    sectionIndex: 2,
+  },
+  { 
+    id: 'solutions', 
+    name: '客户案例', 
+    sectionIndex: 3,
+    link: '#',
+  },
+  { 
+    id: 'news', 
+    name: '多模态大模型', 
+    link: '#',
+    sectionIndex: 4,
   },
 ];

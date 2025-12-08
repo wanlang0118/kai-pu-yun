@@ -1,63 +1,22 @@
-import { useState, useEffect, useRef } from 'react';
+import { useRef } from 'react';
 import './FullPageScroll.css';
 
 const FullPageScroll = ({ children, showNavigation = true }) => {
-  const [currentSection, setCurrentSection] = useState(0);
-  const [isScrolling, setIsScrolling] = useState(false);
   const sectionsRef = useRef([]);
-  const [isMobile, setIsMobile] = useState(false);
-
-  useEffect(() => {
-    const checkMobile = () => {
-      const mobile = window.innerWidth <= 1024 || window.innerHeight <= 500;
-      setIsMobile(mobile);
-    };
-    
-    checkMobile();
-    window.addEventListener('resize', checkMobile);
-    
-    return () => window.removeEventListener('resize', checkMobile);
-  }, []);
-
-  useEffect(() => {
-    if (isMobile) return;
-
-    const handleWheel = (e) => {
-      if (isScrolling) return;
-      
-      e.preventDefault();
-      const sections = sectionsRef.current.filter(Boolean);
-      
-      if (e.deltaY > 0 && currentSection < sections.length - 1) {
-        setIsScrolling(true);
-        setCurrentSection(currentSection + 1);
-        setTimeout(() => setIsScrolling(false), 1000);
-      } else if (e.deltaY < 0 && currentSection > 0) {
-        setIsScrolling(true);
-        setCurrentSection(currentSection - 1);
-        setTimeout(() => setIsScrolling(false), 1000);
-      }
-    };
-
-    window.addEventListener('wheel', handleWheel, { passive: false });
-    
-    return () => window.removeEventListener('wheel', handleWheel);
-  }, [currentSection, isScrolling, isMobile]);
-
-  useEffect(() => {
-    if (isMobile) return;
-    
-    const section = sectionsRef.current[currentSection];
-    if (section) {
-      section.scrollIntoView({ behavior: 'smooth' });
-    }
-  }, [currentSection, isMobile]);
 
   const sections = Array.isArray(children) ? children : [children];
   const sectionCount = sections.length;
 
+  // 点击导航点时平滑滚动到对应区域
+  const scrollToSection = (index) => {
+    const section = sectionsRef.current[index];
+    if (section) {
+      section.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
   return (
-    <div className={`fullpage-container ${isMobile ? 'mobile' : ''}`}>
+    <div className="fullpage-container">
       {sections.map((child, index) => (
         <section 
           key={index}
@@ -68,14 +27,14 @@ const FullPageScroll = ({ children, showNavigation = true }) => {
         </section>
       ))}
       
-      {/* 滚动指示器 */}
-      {showNavigation && !isMobile && sectionCount > 1 && (
+      {/* 滚动指示器 - 点击可跳转 */}
+      {showNavigation && sectionCount > 1 && (
         <div className="fp-navigation">
           {Array.from({ length: sectionCount }).map((_, index) => (
             <div
               key={index}
-              className={`fp-dot ${currentSection === index ? 'active' : ''}`}
-              onClick={() => setCurrentSection(index)}
+              className="fp-dot"
+              onClick={() => scrollToSection(index)}
             />
           ))}
         </div>

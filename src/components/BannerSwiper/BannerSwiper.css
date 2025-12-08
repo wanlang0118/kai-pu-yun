@@ -1,7 +1,16 @@
+/* Banner轮播容器 */
+.banner-swiper-container {
+  width: 100%;
+  height: 100%;
+  min-height: 60vh;
+  flex: 1;
+}
+
 /* Banner轮播样式 */
 .banner-swiper {
   width: 100%;
   height: 100%;
+  min-height: 500px;
   position: relative;
 }
 
@@ -9,13 +18,43 @@
   height: 100%;
 }
 
+.banner-swiper .swiper-slide {
+  height: 100%;
+}
+
 .banner-slide {
   width: 100%;
   height: 100%;
-  background-size: cover;
+  background-size: contain;
   background-position: center;
   background-repeat: no-repeat;
+  background-color: #1a1a2e;
   position: relative;
+  overflow: hidden;
+}
+
+/* 视频背景样式 - 用于轮播图的视频背景 */
+.banner-video {
+  /* 绝对定位，相对于父容器 */
+  position: absolute;
+  /* 垂直居中起点 */
+  top: 50%;
+  /* 水平居中起点 */
+  left: 50%;
+  /* 最大宽度限制，保持清晰度 */
+  max-width: 130%;
+  /* 最大高度限制 */
+  max-height: 130%;
+  /* 宽度自适应 */
+  width: 1800px;
+  /* 高度自适应 */
+  height: auto;
+  /* 居中定位 - 向左上偏移自身50% */
+  transform: translate(-50%, -50%);
+  /* 保持视频原始比例，不拉伸 */
+  object-fit: contain;
+  /* 确保视频在最底层 */
+  z-index: 0;
 }
 
 .banner-content {
@@ -27,11 +66,12 @@
   display: flex;
   align-items: center;
   padding: 0 5%;
+  z-index: 1;
 }
 
 .banner-text-wrapper {
-  max-width: 600px;
-  padding-top: 60px;
+  max-width: 700px;
+  padding-top: 400px;
 }
 
 .banner-title {

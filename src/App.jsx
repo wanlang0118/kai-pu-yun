@@ -13,7 +13,6 @@ import Footer from './components/Footer/Footer';  // 网站底部信息
 import BannerSwiper from './components/BannerSwiper/BannerSwiper';  // 轮播图组件
 import NewsSection from './components/NewsSection/NewsSection';  // 新闻资讯模块
 import MultimodalModel from './components/MultimodalModel/MultimodalModel';  // 多模态大模型展示
-import SmartComputing from './components/SmartComputing/SmartComputing';  // 智算产品展示
 import ProductsServices from './components/ProductsServices/ProductsServices';  // 产品与服务展示
 import AIIndustry from './components/AIIndustry/AIIndustry';  // AI+行业展示
 import Advantages from './components/Advantages/Advantages';  // 核心优势展示
@@ -26,10 +25,8 @@ import {
   banners,  // 轮播图数据
   newsData,  // 新闻数据
   multimodalAbilities,  // 多模态能力数据
-  smartComputingProducts,  // 智算产品数据
   productsServices,  // 产品服务数据
-  aiIndustryData,  // AI+行业数据
-  advantagesData  // 核心优势数据
+  aiIndustryData  // AI+行业数据
 } from './config/homeData';
 
 // 导入样式文件
@@ -64,23 +61,25 @@ function App() {
           <BannerSwiper banners={banners} />  {/* 传入轮播图数据 */}
           <NewsSection newsData={newsData} />  {/* 传入新闻数据 */}
         </div>
+        
+        {/* Section 2: 核心优势展示 */}
+        <Advantages />
 
-        {/* Section 2: 多模态大模型能力展示 */}
-        <MultimodalModel abilities={multimodalAbilities} />
-
-        {/* Section 3: 智算产品介绍 */}
-        <SmartComputing products={smartComputingProducts} />
-
-        {/* Section 4: 产品与服务列表 */}
+        {/* Section 3: 产品与服务列表 */}
         <ProductsServices products={productsServices} />
 
-        {/* Section 5: AI+行业展示 */}
+
+
+
+
+        {/* Section 4: AI+行业展示 */}
         <AIIndustry industries={aiIndustryData} />
+        {/* Section 5: 多模态大模型能力展示 */}
+        <MultimodalModel abilities={multimodalAbilities} />
 
-        {/* Section 6: 核心优势展示 */}
-        <Advantages advantages={advantagesData} />
 
-        {/* Section 7: 页脚信息 */}
+
+        {/* Section 6: 页脚信息 */}
         <Footer />
       </FullPageScroll>
     </div>

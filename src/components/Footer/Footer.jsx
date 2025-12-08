@@ -1,5 +1,5 @@
-import { useState } from 'react';
 import './Footer.css';
+import useScrollAnimation from '../../hooks/useScrollAnimation';
 
 // SVG图标组件
 const icons = {
@@ -69,27 +69,8 @@ const icons = {
 };
 
 const Footer = () => {
-  const [formData, setFormData] = useState({
-    name: '',
-    phone: '',
-    email: '',
-    message: ''
-  });
-
-  const handleInputChange = (e) => {
-    const { name, value } = e.target;
-    setFormData(prev => ({
-      ...prev,
-      [name]: value
-    }));
-  };
-
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    console.log('提交的表单数据:', formData);
-    alert('感谢您的留言，我们会尽快与您联系！');
-    setFormData({ name: '', phone: '', email: '', message: '' });
-  };
+  // 滚动动画 hooks
+  const { ref: footerRef, isVisible: footerVisible } = useScrollAnimation({ threshold: 0.1 });
 
   // 页脚链接数据
   const footerLinks = {
@@ -112,77 +93,11 @@ const Footer = () => {
 
   return (
     <footer className="footer">
-      {/* 联系我们表单区域 */}
-      <div className="contact-form-section">
-        <div className="contact-form-container">
-          {/* 左侧：标题和描述 */}
-          <div className="form-left">
-            <h3>让我们开始对话</h3>
-            <p className="form-desc">
-              填写以下表单，我们的团队将在24小时内与您联系，为您提供专业的咨询和解决方案。
-            </p>
-          </div>
-          
-          {/* 右侧：表单 */}
-          <div className="form-right">
-            <form onSubmit={handleSubmit} className="contact-form">
-              <div className="form-row">
-                <div className="form-group">
-                  <label>姓名</label>
-                  <input 
-                    type="text" 
-                    name="name"
-                    value={formData.name}
-                    onChange={handleInputChange}
-                    placeholder="您的姓名" 
-                    required 
-                  />
-                </div>
-                <div className="form-group">
-                  <label>电话</label>
-                  <input 
-                    type="tel" 
-                    name="phone"
-                    value={formData.phone}
-                    onChange={handleInputChange}
-                    placeholder="您的联系电话" 
-                    required 
-                  />
-                </div>
-              </div>
-              
-              <div className="form-group">
-                <label>邮箱</label>
-                <input 
-                  type="email" 
-                  name="email"
-                  value={formData.email}
-                  onChange={handleInputChange}
-                  placeholder="您的电子邮箱" 
-                />
-              </div>
-              
-              <div className="form-group">
-                <label>留言</label>
-                <textarea 
-                  name="message"
-                  value={formData.message}
-                  onChange={handleInputChange}
-                  placeholder="请输入您的需求或问题"
-                  rows="3"
-                ></textarea>
-              </div>
-              
-              <button type="submit" className="submit-btn">
-                提交信息
-              </button>
-            </form>
-          </div>
-        </div>
-      </div>
-
       {/* 页脚信息区 */}
-      <div className="footer-main">
+      <div 
+        ref={footerRef}
+        className={`footer-main scroll-fade-in-children ${footerVisible ? 'visible' : ''}`}
+      >
         <div className="footer-container">
           {/* 公司简介 */}
           <div className="footer-column company-info">

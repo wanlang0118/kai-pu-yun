@@ -29,6 +29,7 @@ import './BannerSwiper.css';
  */
 const BannerSwiper = ({ banners }) => {
   return (
+    <div className="banner-swiper-container">
     <Swiper
       // ============ Swiper 配置项 ============
       modules={[Pagination, Autoplay]}  // 启用的功能模块
@@ -47,15 +48,31 @@ const BannerSwiper = ({ banners }) => {
       }}
       loop={true}                        // 开启循环模式
       className="banner-swiper"          // 容器类名
+      style={{ width: '100%', height: '100%', minHeight: '60vh' }}
     >
       {/* ============ 遍历渲染轮播幻灯片 ============ */}
-      {banners.map((banner) => (
+      {banners.map((banner) => {
+        // 判断是否为视频文件
+        const isVideo = /\.(mp4|webm|ogg)$/i.test(banner.image);
+        
+        return (
         <SwiperSlide key={banner.id}>
-          {/* 幻灯片容器 - 背景图通过内联样式设置 */}
+          {/* 幻灯片容器 */}
           <div 
             className="banner-slide" 
-            style={{ backgroundImage: `url(${banner.image})` }}
+            style={!isVideo ? { backgroundImage: `url(${banner.image})` } : {}}
           >
+            {/* 视频背景 */}
+            {isVideo && (
+              <video
+                className="banner-video"
+                src={banner.image}
+                autoPlay
+                muted
+                loop
+                playsInline
+              />
+            )}
             {/* 内容区域 - 包含文字和按钮 */}
             <div className="banner-content">
               <div className="banner-text-wrapper">
@@ -80,22 +97,15 @@ const BannerSwiper = ({ banners }) => {
                   </div>
                 )}
 
-                {/* 行动按钮 - 外部链接在新窗口打开 */}
-                <a 
-                  href={banner.link} 
-                  target={banner.link.startsWith('http') ? '_blank' : '_self'} 
-                  className="banner-btn" 
-                  rel="noopener noreferrer"
-                >
-                  {banner.buttonText || '了解更多'}
-                  <span className="btn-arrow">→</span>
-                </a>
+
               </div>
             </div>
           </div>
         </SwiperSlide>
-      ))}
+        );
+      })}
     </Swiper>
+    </div>
   );
 };
 

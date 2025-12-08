@@ -50,6 +50,18 @@
   object-fit: contain;
 }
 
+.featured-card .featured-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 80px;
+  color: #000000;
+  font-size: 12px;
+  font-weight: 500;
+  text-align: center;
+  line-height: 1.4;
+}
+
 .featured-card .featured-info {
   background: linear-gradient(135deg, #b8943f 0%, #7a5a10 100%);
   padding: 12px 10px;
@@ -175,7 +187,7 @@
   font-size: 12px;
   line-height: 1.5;
   display: -webkit-box;
-  -webkit-line-clamp: 1;
+  -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }

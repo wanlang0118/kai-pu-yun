@@ -1,0 +1,1300 @@
+/**
+ * 响应式布局 - 仅平板和手机端
+ * 断点：
+ * - 平板: 768px - 1199px
+ * - 手机: < 768px
+ * 
+ * 重要：不修改 1200px 以上的桌面端样式
+ */
+
+/* ============================================
+   Header 顶部导航 - 平板和手机端优化
+   ============================================ */
+
+/* 平板端导航 (768px - 1199px) */
+@media (min-width: 768px) and (max-width: 1199px) {
+  .header {
+    height: 60px !important;
+    background-color: rgba(10, 20, 50, 0.92) !important;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+  
+  .head {
+    height: 60px !important;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .head .logo {
+    width: auto !important;
+  }
+  
+  .head .logo img {
+    height: 36px;
+  }
+  
+  /* 平板端隐藏桌面导航，显示汉堡菜单 */
+  .head .nav {
+    display: none !important;
+    width: 100% !important;
+  }
+  
+  .head .nav.nav-open {
+    display: block !important;
+    position: fixed !important;
+    top: 60px !important;
+    left: 0;
+    width: 100% !important;
+    background-color: rgba(18, 42, 88, 0.98) !important;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    max-height: 70vh;
+    overflow-y: auto;
+    z-index: 9999;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  }
+  
+  .head .nav.nav-open ul {
+    display: block !important;
+    height: auto !important;
+    padding: 10px 0;
+  }
+  
+  .head .nav.nav-open ul li {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 0 25px;
+    display: block !important;
+    height: auto !important;
+  }
+  
+  .head .nav.nav-open ul li > a {
+    line-height: 50px;
+    color: #fff !important;
+    font-size: 16px;
+    display: block;
+  }
+  
+  .head .menu_button {
+    display: flex !important;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 26px;
+    height: 20px;
+    cursor: pointer;
+    margin-left: 20px;
+  }
+  
+  .head .menu_button i {
+    display: block !important;
+    width: 26px;
+    height: 3px;
+    background: #fff;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+  }
+  
+  .head .login {
+    display: none !important;
+  }
+  
+  .head .right {
+    display: flex !important;
+    align-items: center;
+  }
+}
+
+/* 手机端导航 (< 768px) */
+@media (max-width: 767px) {
+  .header {
+    height: 55px !important;
+    background-color: rgba(10, 20, 50, 0.95) !important;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+  
+  .head {
+    height: 55px !important;
+    width: 94%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .head .logo {
+    width: auto !important;
+  }
+  
+  .head .logo img {
+    height: 28px;
+  }
+  
+  .head .nav {
+    display: none !important;
+  }
+  
+  .head .nav.nav-open {
+    display: block !important;
+    position: fixed !important;
+    top: 55px !important;
+    left: 0;
+    width: 100% !important;
+    background-color: rgba(18, 42, 88, 0.98) !important;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    max-height: 70vh;
+    overflow-y: auto;
+    z-index: 9999;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  }
+  
+  .head .nav.nav-open ul {
+    display: block !important;
+    height: auto !important;
+    padding: 8px 0;
+  }
+  
+  .head .nav.nav-open ul li {
+    padding: 0 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    display: block !important;
+    height: auto !important;
+  }
+  
+  .head .nav.nav-open ul li > a {
+    line-height: 48px;
+    font-size: 15px;
+    color: #fff !important;
+    display: block;
+  }
+  
+  .head .menu_button {
+    display: flex !important;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 24px;
+    height: 18px;
+    cursor: pointer;
+    margin-left: 15px;
+  }
+  
+  .head .menu_button i {
+    display: block !important;
+    width: 24px;
+    height: 2px;
+    background: #fff;
+    border-radius: 1px;
+    transition: all 0.3s ease;
+  }
+  
+  .head .login {
+    display: none !important;
+  }
+  
+  .head .right {
+    display: flex !important;
+    align-items: center;
+  }
+}
+
+
+/* ============================================
+   Banner 轮播图 - 平板和手机端优化
+   ============================================ */
+
+/* 平板端轮播图 */
+@media (min-width: 768px) and (max-width: 1199px) {
+  .banner-swiper {
+    min-height: 500px;
+  }
+  
+  .banner-content {
+    padding: 0 4%;
+    padding-top: 60px; /* 为header留出空间 */
+  }
+  
+  .banner-text-wrapper {
+    max-width: 550px;
+    padding-top: 80px;
+  }
+  
+  .banner-title {
+    font-size: 36px;
+    margin-bottom: 15px;
+    line-height: 1.3;
+  }
+  
+  .banner-subtitle {
+    font-size: 28px;
+  }
+  
+  .banner-desc {
+    font-size: 14px;
+    margin-bottom: 25px;
+    line-height: 1.8;
+  }
+  
+  .banner-desc span {
+    margin-right: 12px;
+    padding: 3px 10px;
+    margin-bottom: 8px;
+  }
+  
+  .banner-btn {
+    padding: 12px 24px;
+    font-size: 14px;
+  }
+  
+  .banner-swiper .swiper-pagination {
+    bottom: 20px !important;
+  }
+  
+  .banner-swiper .swiper-pagination-bullet {
+    width: 50px;
+    height: 3px;
+  }
+  
+  .banner-swiper .swiper-pagination-bullet-active {
+    width: 70px;
+  }
+}
+
+/* 手机端轮播图 */
+@media (max-width: 767px) {
+  .banner-swiper {
+    min-height: 400px;
+  }
+  
+  .banner-slide {
+    background-position: center top;
+  }
+  
+  .banner-content {
+    padding: 0 15px;
+    padding-top: 50px; /* 为header留出空间 */
+    align-items: flex-start;
+  }
+  
+  .banner-text-wrapper {
+    max-width: 100%;
+    padding-top: 60px;
+  }
+  
+  .banner-title {
+    font-size: 24px;
+    margin-bottom: 12px;
+    line-height: 1.4;
+  }
+  
+  .banner-subtitle {
+    font-size: 20px;
+    display: block;
+    margin-top: 5px;
+  }
+  
+  .banner-desc {
+    font-size: 13px;
+    margin-bottom: 20px;
+    line-height: 1.7;
+  }
+  
+  .banner-desc span {
+    display: inline-block;
+    margin-right: 8px;
+    margin-bottom: 6px;
+    padding: 2px 8px;
+    font-size: 12px;
+  }
+  
+  .banner-btn {
+    padding: 10px 20px;
+    font-size: 13px;
+    margin-top: 10px;
+  }
+  
+  .banner-swiper .swiper-pagination {
+    bottom: 15px !important;
+    right: 15px !important;
+  }
+  
+  .banner-swiper .swiper-pagination-bullet {
+    width: 30px;
+    height: 3px;
+  }
+  
+  .banner-swiper .swiper-pagination-bullet-active {
+    width: 45px;
+  }
+}
+
+
+/* ============================================
+   瀑布流布局 (Masonry) 工具类
+   使用 CSS Columns 实现
+   ============================================ */
+
+/* 平板端瀑布流 - 2列 */
+@media (min-width: 768px) and (max-width: 1199px) {
+  .masonry-tablet {
+    column-count: 2;
+    column-gap: 20px;
+  }
+  
+  .masonry-tablet > * {
+    break-inside: avoid;
+    margin-bottom: 20px;
+    display: inline-block;
+    width: 100%;
+  }
+}
+
+/* 手机端瀑布流 - 1-2列可选 */
+@media (max-width: 767px) {
+  .masonry-mobile-1 {
+    column-count: 1;
+    column-gap: 15px;
+  }
+  
+  .masonry-mobile-2 {
+    column-count: 2;
+    column-gap: 12px;
+  }
+  
+  .masonry-mobile-1 > *,
+  .masonry-mobile-2 > * {
+    break-inside: avoid;
+    margin-bottom: 15px;
+    display: inline-block;
+    width: 100%;
+  }
+}
+
+
+/* ============================================
+   交错网格布局 (Staggered Grid)
+   使用 CSS Grid 实现
+   ============================================ */
+
+@media (max-width: 1199px) {
+  .staggered-grid {
+    display: grid;
+    gap: 20px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  .staggered-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  /* 交错效果 - 奇数项偏移 */
+  .staggered-grid > *:nth-child(odd) {
+    transform: translateY(15px);
+  }
+}
+
+@media (max-width: 767px) {
+  .staggered-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  
+  .staggered-grid > *:nth-child(odd) {
+    transform: none;
+  }
+}
+
+
+/* ============================================
+   容器和间距优化
+   ============================================ */
+
+/* 平板端容器 */
+@media (min-width: 768px) and (max-width: 1199px) {
+  .container,
+  .news-container,
+  .products-services .container,
+  .smart-computing .container,
+  .advantages-container,
+  .footer-container,
+  .contact-form-container {
+    padding-left: 30px !important;
+    padding-right: 30px !important;
+  }
+  
+  /* 标题缩放 */
+  .section12 .title h3,
+  .smart-computing .title h3,
+  .products-services .title h3,
+  .ai-industry-title h3 {
+    font-size: 36px;
+  }
+}
+
+/* 手机端容器 */
+@media (max-width: 767px) {
+  .container,
+  .news-container,
+  .products-services .container,
+  .smart-computing .container,
+  .footer-container,
+  .contact-form-container {
+    padding-left: 15px !important;
+    padding-right: 15px !important;
+  }
+}
+
+
+/* ============================================
+   组件特定响应式样式
+   ============================================ */
+
+/* ---------- News Section 新闻模块 ---------- */
+@media (min-width: 768px) and (max-width: 1199px) {
+  .news-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .news-featured {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  /* 新闻列表瀑布流 */
+  .news-list {
+    column-count: 2;
+    column-gap: 20px;
+    display: block !important;
+  }
+  
+  .news-item {
+    break-inside: avoid;
+    margin-bottom: 20px;
+    display: inline-block;
+    width: 100%;
+  }
+}
+
+@media (max-width: 767px) {
+  .news-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .news-featured {
+    flex-direction: row;
+    width: 100%;
+    justify-content: center;
+    gap: 15px;
+  }
+  
+  .featured-card {
+    width: 45%;
+    max-width: 160px;
+  }
+  
+  .featured-content {
+    display: none; /* 手机端隐藏描述，保持简洁 */
+  }
+  
+  .news-list {
+    display: block !important;
+  }
+  
+  .news-item {
+    margin-bottom: 12px;
+    padding: 12px 15px;
+  }
+  
+  .news-date .day {
+    font-size: 24px;
+  }
+  
+  .news-content h4 {
+    font-size: 13px;
+    -webkit-line-clamp: 1;
+  }
+}
+
+
+/* ---------- Smart Computing 智算产品 ---------- */
+@media (min-width: 768px) and (max-width: 1199px) {
+  .smart-computing {
+    padding: 80px 20px 60px;
+  }
+  
+  .smart-computing .title {
+    margin-bottom: 40px;
+  }
+  
+  /* 瀑布流布局 */
+  .zs-grid {
+    display: block !important;
+    column-count: 2;
+    column-gap: 25px;
+  }
+  
+  .zs-card {
+    break-inside: avoid;
+    margin-bottom: 25px;
+    display: inline-block;
+    width: 100%;
+  }
+}
+
+@media (max-width: 767px) {
+  .smart-computing {
+    padding: 50px 15px 40px;
+  }
+  
+  .smart-computing .title h3 {
+    font-size: 28px;
+  }
+  
+  /* 单列但带交错效果 */
+  .zs-grid {
+    display: flex !important;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .zs-card {
+    width: 100%;
+  }
+  
+  /* 交错：奇数项左对齐，偶数项右对齐 */
+  .zs-card:nth-child(even) {
+    margin-left: auto;
+    margin-right: 0;
+    width: 92%;
+  }
+  
+  .zs-card:nth-child(odd) {
+    margin-left: 0;
+    margin-right: auto;
+    width: 92%;
+  }
+}
+
+
+/* ---------- Products Services 产品服务 ---------- */
+@media (min-width: 768px) and (max-width: 1199px) {
+  .products-services {
+    padding: 80px 20px 60px;
+    min-height: auto;
+  }
+  
+  .tab-nav {
+    gap: 15px;
+    margin-bottom: 40px;
+  }
+  
+  .tab-item {
+    min-width: 180px;
+    padding: 15px;
+    margin: 0 10px;
+  }
+  
+  .tab-icon {
+    width: 55px;
+    height: 55px;
+    margin-bottom: 12px;
+  }
+  
+  .panel-inner {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 767px) {
+  .products-services {
+    padding: 50px 15px 40px;
+    min-height: auto;
+  }
+  
+  .products-services .title h3 {
+    font-size: 28px;
+  }
+  
+  /* Tab 变为 2x2 网格 */
+  .tab-nav {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin-bottom: 30px;
+  }
+  
+  .tab-item {
+    min-width: 0;
+    width: 100%;
+    padding: 12px 8px;
+    margin: 0;
+  }
+  
+  .tab-icon {
+    width: 36px;
+    height: 36px;
+    margin-bottom: 8px;
+  }
+  
+  .tab-txt {
+    font-size: 12px;
+  }
+  
+  .panel-text h4 {
+    font-size: 20px;
+  }
+  
+  .panel-desc {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+}
+
+
+/* ---------- AI Industry AI+行业 ---------- */
+@media (min-width: 768px) and (max-width: 1199px) {
+  .ai-industry {
+    padding: 60px 0 0;
+    min-height: auto;
+  }
+  
+  .ai-industry-title {
+    margin-bottom: 40px;
+  }
+  
+  .ai-industry-title h3 {
+    font-size: 36px;
+  }
+  
+  .cards-wrapper {
+    height: 450px;
+  }
+  
+  .card-title {
+    font-size: 22px;
+  }
+  
+  .card-description {
+    font-size: 14px;
+    padding: 0 20px;
+    line-height: 1.8;
+  }
+}
+
+@media (max-width: 767px) {
+  .ai-industry {
+    padding: 40px 0 0;
+    min-height: auto;
+  }
+  
+  .ai-industry-title {
+    margin-bottom: 25px;
+  }
+  
+  .ai-industry-title h3 {
+    font-size: 26px;
+  }
+  
+  /* 卡片改为可滑动的横向列表 */
+  .cards-wrapper {
+    height: auto;
+    min-height: 280px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding: 0 15px 15px;
+  }
+  
+  .industry-card {
+    flex: 0 0 75%;
+    min-width: 250px;
+    height: 280px;
+    scroll-snap-align: center;
+    border-radius: 12px;
+    margin-right: 15px;
+  }
+  
+  .industry-card:last-child {
+    margin-right: 0;
+  }
+  
+  .card-title {
+    font-size: 18px;
+  }
+  
+  .card-icon svg {
+    width: 36px;
+    height: 36px;
+  }
+  
+  .card-description {
+    font-size: 12px;
+    line-height: 1.6;
+    padding: 0 15px;
+  }
+  
+  /* 激活状态调整 */
+  .industry-card.active .card-content {
+    transform: scale(1.05);
+  }
+  
+  .industry-card.active .card-icon-box {
+    top: 35%;
+  }
+}
+
+
+/* ---------- Advantages 核心优势 ---------- */
+@media (min-width: 768px) and (max-width: 1199px) {
+  .advantages-section {
+    padding: 50px 0;
+  }
+  
+  .advantages-container {
+    grid-template-columns: 40% 60%;
+    min-height: 550px;
+    max-width: 1100px;
+  }
+  
+  .video-cover {
+    transform: translate(-20px, 20px);
+  }
+  
+  .advantages-list {
+    padding: 35px 30px 35px 25px;
+  }
+  
+  .list-header {
+    margin-bottom: 30px;
+  }
+  
+  .list-header h3 {
+    font-size: 28px;
+  }
+  
+  .list-items {
+    gap: 14px;
+  }
+  
+  .advantage-item {
+    padding: 12px 20px;
+    max-width: 100%;
+  }
+  
+  .advantage-item.offset {
+    margin-left: 40px;
+    margin-right: 0;
+  }
+  
+  .vertical-text span {
+    font-size: 36px;
+  }
+  
+  .vertical-text.vertical-right {
+    left: 80px;
+  }
+}
+
+@media (max-width: 767px) {
+  .advantages-section {
+    padding: 30px 0;
+  }
+  
+  .advantages-container {
+    grid-template-columns: 1fr;
+    grid-template-rows: 200px auto;
+    min-height: auto;
+    padding: 0 15px;
+  }
+  
+  .video-cover {
+    transform: none;
+    border-radius: 12px;
+    min-height: 200px;
+  }
+  
+  .vertical-text.vertical-left,
+  .vertical-text.vertical-right {
+    flex-direction: row;
+    gap: 6px;
+  }
+  
+  .vertical-text.vertical-left {
+    left: 15px;
+    top: 30%;
+  }
+  
+  .vertical-text.vertical-right {
+    left: 15px;
+    top: 60%;
+  }
+  
+  .vertical-text span {
+    font-size: 22px;
+  }
+  
+  .advantages-list {
+    padding: 25px 0;
+  }
+  
+  .list-header {
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  
+  .list-header h3 {
+    font-size: 24px;
+  }
+  
+  .header-line {
+    margin: 0 auto;
+  }
+  
+  .list-items {
+    gap: 12px;
+  }
+  
+  /* 交错布局 - 瀑布流效果 */
+  .advantage-item {
+    padding: 12px 16px;
+    border-radius: 30px;
+    max-width: 100%;
+  }
+  
+  .advantage-item.offset {
+    margin-left: 25px;
+    margin-right: 0;
+  }
+  
+  .item-icon {
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+  }
+  
+  .item-icon svg {
+    width: 18px;
+    height: 18px;
+  }
+  
+  .item-text {
+    font-size: 13px;
+  }
+  
+  .play-button {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .play-button svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+
+/* ---------- Footer 页脚 ---------- */
+@media (min-width: 768px) and (max-width: 1199px) {
+  .footer {
+    padding: 100px 0;
+  }
+  
+  .contact-form-section {
+    padding: 40px 30px;
+  }
+  
+  .contact-form-container {
+    grid-template-columns: 1fr 1.8fr;
+    gap: 40px;
+  }
+  
+  .footer-main {
+    padding: 50px 30px 35px;
+  }
+  
+  .footer-container {
+    grid-template-columns: 1.2fr 1fr 1fr;
+    gap: 30px;
+  }
+  
+  .footer-column.company-info {
+    grid-column: 1;
+  }
+}
+
+@media (max-width: 767px) {
+  .footer {
+    padding: 60px 0;
+  }
+  
+  .contact-form-section {
+    padding: 30px 15px;
+  }
+  
+  .contact-form-container {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  
+  .form-left {
+    text-align: center;
+  }
+  
+  .form-left h3 {
+    font-size: 20px;
+  }
+  
+  .form-desc {
+    font-size: 13px;
+  }
+  
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  
+  .footer-main {
+    padding: 40px 15px 30px;
+  }
+  
+  /* 瀑布流布局 */
+  .footer-container {
+    display: block !important;
+    column-count: 2;
+    column-gap: 20px;
+  }
+  
+  .footer-column {
+    break-inside: avoid;
+    margin-bottom: 25px;
+    display: inline-block;
+    width: 100%;
+  }
+  
+  .footer-column.company-info {
+    column-span: all;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  .company-logo {
+    justify-content: center;
+  }
+  
+  .social-links {
+    justify-content: center;
+  }
+  
+  .column-title h4 {
+    font-size: 14px;
+  }
+  
+  .footer-links a,
+  .contact-info li {
+    font-size: 12px;
+  }
+}
+
+
+/* ---------- Multimodal Model 多模态大模型 ---------- */
+/* 平板端 - 保持旋转动画，整体缩小 */
+@media (min-width: 768px) and (max-width: 1199px) {
+  .section12 {
+    padding: 40px 15px 30px;
+    min-height: 500px;
+    overflow: hidden;
+  }
+  
+  .section12 .title {
+    padding-top: 20px;
+    margin-bottom: 2%;
+  }
+  
+  .section12 .title h3 {
+    font-size: 26px;
+  }
+  
+  /* 3D容器缩小 */
+  .kwcontainer {
+    height: 450px !important;
+    transform: rotateX(18deg) !important;
+    width: 100% !important;
+  }
+  
+  /* 卡片容器 */
+  .borther {
+    width: 70% !important;
+    margin-left: 15% !important;
+  }
+  
+  /* 能力卡片 - 保持动画 */
+  .ball {
+    width: 100px !important;
+    height: 120px !important;
+  }
+  
+  .ball_1 {
+    font-size: 14px !important;
+    padding-left: 22px !important;
+    background-size: 16px !important;
+  }
+  
+  .ball_2 {
+    width: 100px !important;
+    padding: 10px 0 !important;
+  }
+  
+  .ball_2 li {
+    font-size: 12px !important;
+  }
+  
+  /* 圆环轨道缩小 */
+  .zp1 .hx-box li span,
+  .zp2 .hx-box li span {
+    background-size: 75% !important;
+  }
+  
+  /* 中心球体缩小 */
+  .yq {
+    width: 45% !important;
+    margin-left: -22.5% !important;
+  }
+  
+  .yq img {
+    width: 70% !important;
+  }
+  
+  /* 底座缩小 */
+  .dizuo {
+    width: 55% !important;
+  }
+  
+  /* 底部标签 */
+  .kaiws_dw {
+    font-size: 11px !important;
+    width: 200px !important;
+    height: 70px !important;
+    line-height: 55px !important;
+    padding-right: 25px !important;
+    background-size: contain !important;
+  }
+  
+  .kaiwsj {
+    font-size: 18px !important;
+    width: 150px !important;
+    margin-left: -75px !important;
+  }
+}
+
+/* 手机端动画 keyframes - 缩小移动范围 */
+@keyframes mobileAnimX {
+  0% { left: 0; }
+  100% { left: 180px; }
+}
+
+@keyframes mobileAnimY {
+  0% { top: 0; }
+  100% { top: 60px; }
+}
+
+@keyframes mobileScale {
+  0% { transform: scale(0.6); z-index: 0; }
+  50% { transform: scale(1); z-index: 3; }
+  100% { transform: scale(0.7); z-index: 0; }
+}
+
+/* 手机端多模态大模型 */
+@media (max-width: 767px) {
+  .section12 {
+    padding: 20px 10px 10px !important;
+    min-height: 360px !important;
+    overflow: hidden !important;
+  }
+  
+  .section12 .title {
+    padding-top: 10px !important;
+    margin-bottom: 5px !important;
+  }
+  
+  .section12 .title h3 {
+    font-size: 18px !important;
+  }
+  
+  .kwcontainer {
+    height: 300px !important;
+    transform: rotateX(15deg) !important;
+  }
+  
+  .borther {
+    position: absolute !important;
+    display: block !important;
+    width: 260px !important;
+    left: 50% !important;
+    margin-left: -130px !important;
+  }
+  
+  .ball {
+    position: absolute !important;
+    width: 60px !important;
+    height: auto !important;
+    animation-name: mobileAnimX, mobileAnimY, mobileScale !important;
+    animation-duration: 10s, 10s, 20s !important;
+    animation-timing-function: cubic-bezier(0.36, 0, 0.64, 1) !important;
+    animation-iteration-count: infinite !important;
+    animation-direction: alternate !important;
+  }
+  
+  .ball_1 {
+    font-size: 9px !important;
+    padding-left: 14px !important;
+    background-size: 10px !important;
+  }
+  
+  .ball_2 {
+    width: 60px !important;
+    padding: 5px 0 !important;
+    border-radius: 5px !important;
+  }
+  
+  .ball_2 li {
+    font-size: 8px !important;
+  }
+  
+  .ball_3::after {
+    bottom: -16px !important;
+    left: 20px !important;
+    width: 12px !important;
+    height: 14px !important;
+  }
+  
+  .zp1 .hx-box li span,
+  .zp2 .hx-box li span {
+    background-size: 50% !important;
+  }
+  
+  .yq {
+    width: 50% !important;
+    margin-left: -25% !important;
+    bottom: 15% !important;
+  }
+  
+  .yq img {
+    width: 55% !important;
+  }
+  
+  .dizuo {
+    width: 45% !important;
+    bottom: -5% !important;
+  }
+  
+  .kaiws_dw {
+    display: none !important;
+  }
+  
+  .kaiwsj {
+    font-size: 10px !important;
+    width: 80px !important;
+    margin-left: -40px !important;
+    top: 38% !important;
+  }
+}
+
+
+/* ---------- FullPage Scroll 全屏滚动 ---------- */
+@media (max-width: 1199px) {
+  .fullpage-container {
+    overflow-y: auto !important;
+    height: auto !important;
+    min-height: 100vh;
+  }
+  
+  .fp-section {
+    min-height: auto !important;
+  }
+  
+  /* 首屏高度调整 */
+  .section-banner {
+    height: auto;
+    min-height: 100vh;
+  }
+}
+
+@media (max-width: 767px) {
+  .section-banner {
+    min-height: auto;
+  }
+  
+  .section-banner .banner-swiper {
+    min-height: 60vh;
+  }
+}
+
+/* ============================================
+   平滑过渡 - 确保断点切换无跳跃
+   ============================================ */
+
+/* 所有容器和组件的过渡效果 */
+.container,
+.news-container,
+.news-item,
+.zs-card,
+.tab-item,
+.industry-card,
+.advantage-item,
+.footer-column,
+.panel-inner,
+.advantages-container,
+.footer-container {
+  transition: all 0.3s ease;
+}
+
+/* 隐藏水平滚动条但保留功能 */
+@media (max-width: 767px) {
+  .cards-wrapper::-webkit-scrollbar {
+    height: 4px;
+  }
+  
+  .cards-wrapper::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.1);
+    border-radius: 2px;
+  }
+  
+  .cards-wrapper::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 2px;
+  }
+}
+
+
+/* ============================================
+   工具类 - 响应式显示/隐藏
+   ============================================ */
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  .hide-tablet {
+    display: none !important;
+  }
+  .show-tablet {
+    display: block !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .hide-mobile {
+    display: none !important;
+  }
+  .show-mobile {
+    display: block !important;
+  }
+}
+
+@media (min-width: 1200px) {
+  .hide-desktop {
+    display: none !important;
+  }
+}

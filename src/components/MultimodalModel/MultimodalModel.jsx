@@ -13,6 +13,7 @@
 // ============ 导入依赖 ============
 // React Hooks: useEffect 用于副作用处理，useRef 用于获取 DOM 引用
 import { useEffect, useRef } from 'react';
+import useScrollAnimation from '../../hooks/useScrollAnimation';
 // 组件样式文件
 import './MultimodalModel.css';
 
@@ -26,6 +27,10 @@ const MultimodalModel = ({ abilities }) => {
   // ============ Refs 定义 ============
   // 用于获取能力卡片容器的 DOM 引用，以便操作子元素动画
   const brotherRef = useRef(null);
+  
+  // 滚动动画 hooks
+  const { ref: titleRef, isVisible: titleVisible } = useScrollAnimation();
+  const { ref: containerRef, isVisible: containerVisible } = useScrollAnimation({ threshold: 0.15 });
 
   // ============ 副作用处理 ============
   useEffect(() => {
@@ -67,12 +72,18 @@ const MultimodalModel = ({ abilities }) => {
   return (
     <div className="section section12">
       {/* ============ 页面标题区域 ============ */}
-      <div className="title">
-        <h3>开悟多模态大模型</h3>
+      <div 
+        ref={titleRef}
+        className={`title scroll-fade-in ${titleVisible ? 'visible' : ''}`}
+      >
+        <h3>多模态大模型</h3>
       </div>
 
       {/* ============ 3D 场景主容器 ============ */}
-      <div className="kwcontainer">
+      <div 
+        ref={containerRef}
+        className={`kwcontainer scroll-fade-scale ${containerVisible ? 'visible' : ''}`}
+      >
         
         {/* 中心球体图片 - 展示大模型核心视觉 */}
         <div className="yq">
@@ -124,7 +135,7 @@ const MultimodalModel = ({ abilities }) => {
           {/* m-hide: 移动端隐藏 */}
           <div className="kaiws m-hide">
             <div className="kaiwsc">
-              <div className="kaiwsj">开悟大模型能力集</div>
+              <div className="kaiwsj">大模型能力集</div>
               {/* 四个方向的装饰性指示器 */}
               <div className="kaiws_dw kaiws_1"></div>
               <div className="kaiws_dw kaiws_2"></div>

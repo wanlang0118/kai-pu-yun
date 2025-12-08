@@ -1,16 +1,24 @@
 import './NewsSection.css';
+import useScrollAnimation from '../../hooks/useScrollAnimation';
 
 const NewsSection = ({ newsData }) => {
   const { featured, normal } = newsData;
+  
+  // 滚动动画 hooks
+  const { ref: featuredRef, isVisible: featuredVisible } = useScrollAnimation();
+  const { ref: listRef, isVisible: listVisible } = useScrollAnimation({ threshold: 0.2 });
 
   return (
     <div className="news-section">
       <div className="news-container">
         {/* 左侧特色新闻卡片 */}
-        <div className="news-featured">
+        <div 
+          ref={featuredRef}
+          className={`news-featured scroll-fade-left ${featuredVisible ? 'visible' : ''}`}
+        >
           <a href={featured.link} target="_blank" rel="noopener noreferrer" className="featured-card">
             <div className="featured-image">
-              <img src={featured.image} alt={featured.title} />
+              <span className="featured-text">我们期待与你的合作...</span>
             </div>
             <div className="featured-info">
               <div className="company-name">{featured.companyName}</div>
@@ -28,7 +36,10 @@ const NewsSection = ({ newsData }) => {
         </div>
 
         {/* 右侧新闻列表 */}
-        <div className="news-list">
+        <div 
+          ref={listRef}
+          className={`news-list scroll-fade-right ${listVisible ? 'visible' : ''}`}
+        >
           {normal.map((news, index) => (
             <div className="news-item" key={index}>
               <div className="news-date">

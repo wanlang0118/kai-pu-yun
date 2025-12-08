@@ -10,14 +10,23 @@ const Header = () => {
 
   useEffect(() => {
     const handleResize = debounce(() => {
-      setIsMobile(window.innerWidth <= 991);
+      setIsMobile(window.innerWidth <= 1199);
     }, 200);
     
-    setIsMobile(window.innerWidth <= 991);
+    setIsMobile(window.innerWidth <= 1199);
     window.addEventListener('resize', handleResize);
     
     return () => window.removeEventListener('resize', handleResize);
   }, []);
+
+  // 滚动到指定 section
+  const scrollToSection = (sectionIndex) => {
+    const sections = document.querySelectorAll('.fp-section');
+    if (sections[sectionIndex]) {
+      sections[sectionIndex].scrollIntoView({ behavior: 'smooth' });
+      setIsMenuOpen(false); // 移动端关闭菜单
+    }
+  };
 
   const toggleMenu = () => {
     setIsMenuOpen(!isMenuOpen);
@@ -45,6 +54,7 @@ const Header = () => {
     <div className="header">
       <div className="head flex theme_white">
         <a href="/" className="logo">
+          <img src="/images/index/logo.png" alt="logo" style={{ height: '36px', marginRight: '10px', verticalAlign: 'middle' }} />
           <span className="white" style={{ color: '#fff', fontSize: '18px', fontWeight: 'bold' }}>武汉爱敲科技有限公司</span>
           <span className="default" style={{ color: '#2b5db3', fontSize: '18px', fontWeight: 'bold' }}>武汉爱敲科技有限公司</span>
         </a>
@@ -62,8 +72,11 @@ const Header = () => {
                   href={item.link}
                   className={activeMenu === item.id ? 'on' : ''}
                   onClick={(e) => {
+                    e.preventDefault();
+                    if (item.sectionIndex !== undefined) {
+                      scrollToSection(item.sectionIndex);
+                    }
                     if (item.hasSubmenu && isMobile) {
-                      e.preventDefault();
                       toggleMobileSubmenu(item.id);
                     }
                   }}
@@ -93,8 +106,16 @@ const Header = () => {
         </div>
 
         <div className="flex right">
-
-        
+          {/* 汉堡菜单按钮 - 平板和手机端显示 */}
+          <div 
+            className="menu_button" 
+            onClick={toggleMenu}
+            aria-label="菜单"
+          >
+            <i></i>
+            <i></i>
+            <i></i>
+          </div>
         </div>
       </div>
     </div>

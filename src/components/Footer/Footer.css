@@ -1,118 +1,7 @@
 .footer {
   width: 100%;
   display: flex;
-  padding: 150px 0;
   flex-direction: column;
-}
-
-/* ============ 联系表单区域 ============ */
-.contact-form-section {
-  background: #fff;
-  padding: 50px 20px;
-  border-bottom: 1px solid #eee;
-}
-
-.contact-form-container {
-  max-width: 1100px;
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: 1fr 1.5fr;
-  gap: 60px;
-  align-items: start;
-}
-
-/* 左侧：标题和描述 */
-.form-left {
-  padding-top: 10px;
-}
-
-.form-left h3 {
-  font-size: 26px;
-  font-weight: 700;
-  color: #1a1a2e;
-  margin: 0 0 16px 0;
-}
-
-.form-desc {
-  font-size: 14px;
-  color: #666;
-  margin: 0;
-  line-height: 1.8;
-}
-
-/* 右侧：表单 */
-.form-right {
-  background: #fff;
-}
-
-.contact-form {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-
-.form-row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 16px;
-}
-
-.form-group {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-.form-group label {
-  font-size: 13px;
-  font-weight: 500;
-  color: #333;
-}
-
-.form-group input,
-.form-group textarea {
-  padding: 10px 14px;
-  border: none;
-  border-bottom: 1px solid #ddd;
-  border-radius: 0;
-  font-size: 14px;
-  transition: all 0.3s ease;
-  background: transparent;
-}
-
-.form-group input:focus,
-.form-group textarea:focus {
-  outline: none;
-  border-bottom-color: #2a82e4;
-}
-
-.form-group input::placeholder,
-.form-group textarea::placeholder {
-  color: #bbb;
-}
-
-.form-group textarea {
-  resize: none;
-  min-height: 60px;
-}
-
-.submit-btn {
-  width: 100%;
-  padding: 12px;
-  background: linear-gradient(135deg, #2a82e4 0%, #1a5fb4 100%);
-  color: #fff;
-  border: none;
-  border-radius: 6px;
-  font-size: 14px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all 0.3s ease;
-  margin-top: 8px;
-}
-
-.submit-btn:hover {
-  background: linear-gradient(135deg, #1a5fb4 0%, #0d4a8c 100%);
-  box-shadow: 0 4px 15px rgba(42, 130, 228, 0.3);
 }
 
 /* ============ 页脚主区域 ============ */
@@ -307,27 +196,6 @@
 }
 
 @media (max-width: 768px) {
-  .contact-form-section {
-    padding: 40px 20px;
-  }
-  
-  .contact-form-container {
-    grid-template-columns: 1fr;
-    gap: 30px;
-  }
-  
-  .form-left {
-    text-align: center;
-  }
-  
-  .form-left h3 {
-    font-size: 22px;
-  }
-  
-  .form-row {
-    grid-template-columns: 1fr;
-  }
-  
   .footer-container {
     grid-template-columns: 1fr;
     gap: 30px;
@@ -359,13 +227,3 @@
   }
 }
 
-@media (max-width: 480px) {
-  .form-left h3 {
-    font-size: 20px;
-  }
-  
-  .submit-btn {
-    padding: 12px;
-    font-size: 14px;
-  }
-}
