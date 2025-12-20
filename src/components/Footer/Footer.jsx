@@ -82,7 +82,7 @@ const Footer = () => {
     services: {
       title: '服务项目',
       icon: 'Service',
-      links: ['智能体开发', '数字化转型咨询', '数据分析平台'],
+      links: ['企业AI定制化开发', '数字化转型咨询', '大数据平台开发','网站、APP、小程序开发'],
     },
   };
 
@@ -106,7 +106,7 @@ const Footer = () => {
               <span>武汉爱敲科技有限公司</span>
             </div>
             <p className="company-desc">
-              孵化于湖北省重点实验室，在制造工业数字化技术与应用湖北省工程研究中心指导下成立，已与湖北省大数据与人工智能产业学院达成深度战略合作关系。
+              孵化于湖北省重点实验室，在制造工业数字化技术与应用湖北省工程研究中心指导下成立
             </p>
             <div className="social-links">
               <a href="#" className="social-icon">{getIcon('Phone')}</a>
@@ -151,15 +151,15 @@ const Footer = () => {
             <ul className="contact-info">
               <li>
                 <span className="contact-icon">{getIcon('MapPin')}</span>
-                <span>湖北省武汉市洪山区湖北工业大学</span>
+                <span>湖北省武汉市洪山区湖北工业大学实训中心A栋</span>
               </li>
               <li>
                 <span className="contact-icon">{getIcon('Phone')}</span>
-                <span>400-123-4567</span>
+                <span>15871588863</span>
               </li>
               <li>
                 <span className="contact-icon">{getIcon('Mail')}</span>
-                <span>contact@aoyou.tech</span>
+                <span>1138689417@qq.com</span>
               </li>
             </ul>
           </div>

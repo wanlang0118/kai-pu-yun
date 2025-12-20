@@ -11,38 +11,38 @@
   color: #333;
   display: block;
   width: 100%;
-  font-size: 18px;
-  line-height: 44px;
-  height: 44px;
-  padding-right: 28px;
-  padding-left: 8px;
+  font-size: 1.125rem;
+  line-height: 2.75rem;
+  height: 2.75rem;
+  padding-right: 1.75rem;
+  padding-left: 0.5rem;
   background-color: transparent;
   cursor: pointer;
 }
 
 .pulldown .butn .caret {
   position: absolute;
-  right: 8px;
+  right: 0.5rem;
   top: 50%;
-  margin-top: -3px;
-  width: 11px;
-  height: 6px;
+  margin-top: -0.1875rem;
+  width: 0.6875rem;
+  height: 0.375rem;
   background: url(/images/public/triangle_gray.png) no-repeat;
 }
 
 .pulldown .pulldown-menu {
   width: 100%;
   z-index: 999;
-  max-height: 235px;
+  max-height: 14.6875rem;
   overflow-y: scroll;
   border: 1px solid rgba(255, 255, 255, 0.18);
   background-color: transparent;
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
   position: absolute;
-  top: 44px;
+  top: 2.75rem;
   left: 0;
   display: none;
-  border-radius: 8px;
+  border-radius: 0.5rem;
 }
 
 .pulldown:hover .pulldown-menu {
@@ -51,9 +51,9 @@
 
 .pulldown .pulldown-menu li {
   display: block;
-  padding: 5px 0 5px 10px;
+  padding: 0.3125rem 0 0.3125rem 0.625rem;
   margin: 0;
-  font-size: 14px;
+  font-size: 0.875rem;
   cursor: pointer;
 }
 
@@ -75,7 +75,7 @@
   position: fixed;
   z-index: 99999;
   width: 100%;
-  height: 62px;
+  height: 3.875rem;
   background-color: rgba(19, 0, 0, 23%);
   border-bottom: 1px solid rgba(255, 255, 255, 0.18);
   box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
@@ -84,42 +84,46 @@
 }
 
 .head {
-  width: 94%;
-  height: 62px;
+  width: 98%;
+  height: 3.875rem;
   margin: auto;
   color: #333;
   align-items: center;
+  flex-wrap: nowrap;
 }
 
 .head .default {
   display: block;
+  white-space: nowrap;
 }
 
 .head .white {
   display: none;
+  white-space: nowrap;
 }
 
 .head .logo {
   display: flex;
   align-items: center;
+  flex-shrink: 0;
 }
 
 .head .logo img {
-  height: 40px;
+  height: 2.5rem;
 }
 
 .head .nav {
   width: auto;
   flex: 1;
-  max-width: 60%;
+  max-width: 80%;
 }
 
 .head .nav ul {
   display: flex;
   justify-content: flex-end;
   align-items: center;
-  height: 62px;
-  gap: 5vw;
+  height: 3.875rem;
+  gap: 3vw;
 }
 
 .head .nav li {
@@ -130,7 +134,7 @@
 }
 
 .head .nav li > a {
-  line-height: 36px;
+  line-height: 2.25rem;
   display: block;
   position: relative;
   color: #fff;
@@ -142,7 +146,7 @@
   content: "";
   position: absolute;
   width: 0;
-  height: 3px;
+  height: 0.1875rem;
   background-color: #fbae16;
   bottom: 0;
   left: 0;
@@ -156,8 +160,8 @@
 
 .head .menu {
   position: fixed;
-  width: 100vw;
-  top: 62px;
+  width: 100%;
+  top: 3.875rem;
   height: auto;
   background-color: #ffffff;
   border-bottom: 1px solid rgba(0, 0, 0, 0.1);
@@ -165,7 +169,7 @@
   left: 0;
   display: none;
   text-align: center;
-  padding: 20px 0 30px;
+  padding: 1.25rem 0 1.875rem;
 }
 
 .head .nav li:hover .menu,
@@ -177,8 +181,11 @@
   display: flex;
   justify-content: center;
   gap: 2%;
-  max-width: 1400px;
-  margin: 0 auto;
+  width: 100%; /* ← 修改：100%宽度 */
+  max-width: none;
+  margin: 0;
+  padding: 0 1rem;
+  box-sizing: border-box;
 }
 
 .head .menu dl {
@@ -189,38 +196,38 @@
 
 .head .menu dl dt {
   border-bottom: 1px solid rgba(0, 0, 0, 0.1);
-  margin-bottom: 5px;
-  padding-bottom: 4px;
+  margin-bottom: 0.3125rem;
+  padding-bottom: 0.25rem;
 }
 
 .head .menu dl dt a {
   color: #333 !important;
-  font-size: 20px;
+  font-size: 1.25rem;
   font-weight: 700;
 }
 
 .head .menu dl dd {
-  line-height: 34px;
+  line-height: 2.125rem;
 }
 
 .head .menu dl dd a {
   color: #666 !important;
-  font-size: 16px;
+  font-size: 1rem;
   transition: all 0.3s;
 }
 
 .head .menu dl dd a:hover {
   color: #fbae16 !important;
   background-color: #f5f5f5;
-  padding: 2px 8px;
-  border-radius: 4px;
+  padding: 0.125rem 0.5rem;
+  border-radius: 0.25rem;
 }
 
 .head .login .butn {
   background: url(/images/public/user_gray.png) no-repeat 0;
-  padding-left: 30px;
-  font-size: 16px;
-  padding-right: 20px;
+  padding-left: 1.875rem;
+  font-size: 1rem;
+  padding-right: 1.25rem;
 }
 
 .head .login .butn .caret {
@@ -228,7 +235,7 @@
 }
 
 .head .login .pulldown-menu {
-  width: 200px;
+  width: 12.5rem;
   overflow: hidden;
   right: 0;
   left: auto;
@@ -265,10 +272,10 @@
 
 .head .menu_button {
   position: relative;
-  width: 24px;
-  height: 18px;
+  width: 1.5rem;
+  height: 1.125rem;
   transition: all 0.3s;
-  margin-left: 30px;
+  margin-left: 1.875rem;
   cursor: pointer;
   display: none;
 }
@@ -276,9 +283,9 @@
 .head .menu_button i {
   background: #fff;
   display: block;
-  width: 24px;
-  height: 2px;
-  margin-bottom: 6px;
+  width: 1.5rem;
+  height: 0.125rem;
+  margin-bottom: 0.375rem;
   transition: all 0.3s;
 }
 
@@ -286,14 +293,15 @@
   margin-bottom: 0;
 }
 
-/* 响应式 */
-@media (max-width: 1124px) {
+/* 响应式 ← 修改：改用rem */
+@media (max-width: 70.25rem) { /* 1124px */
   .head .nav {
-    width: 60%;
+    width: auto;
+    max-width: 90%;
   }
 }
 
-@media (max-width: 991px) {
+@media (max-width: 61.94rem) { /* ← 修改：991px */
   .header {
     background-color: transparent;
     height: 50px;

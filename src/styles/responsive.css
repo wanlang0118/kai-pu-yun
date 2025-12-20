@@ -11,17 +11,17 @@
    Header 顶部导航 - 平板和手机端优化
    ============================================ */
 
-/* 平板端导航 (768px - 1199px) */
-@media (min-width: 768px) and (max-width: 1199px) {
+/* 平板端导航 (48rem - 74.94rem) */
+@media (min-width: 48rem) and (max-width: 74.94rem) {
   .header {
-    height: 60px !important;
+    height: 3.75rem !important;
     background-color: rgba(10, 20, 50, 0.92) !important;
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
   }
   
   .head {
-    height: 60px !important;
+    height: 3.75rem !important;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -44,7 +44,7 @@
   .head .nav.nav-open {
     display: block !important;
     position: fixed !important;
-    top: 60px !important;
+    top: 3.75rem !important;
     left: 0;
     width: 100% !important;
     background-color: rgba(18, 42, 88, 0.98) !important;
@@ -60,20 +60,20 @@
   .head .nav.nav-open ul {
     display: block !important;
     height: auto !important;
-    padding: 10px 0;
+    padding: 0.625rem 0;
   }
   
   .head .nav.nav-open ul li {
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-    padding: 0 25px;
+    padding: 0 1.5625rem;
     display: block !important;
     height: auto !important;
   }
   
   .head .nav.nav-open ul li > a {
-    line-height: 50px;
+    line-height: 3.125rem;
     color: #fff !important;
-    font-size: 16px;
+    font-size: 1rem;
     display: block;
   }
   
@@ -81,16 +81,16 @@
     display: flex !important;
     flex-direction: column;
     justify-content: space-between;
-    width: 26px;
-    height: 20px;
+    width: 1.625rem;
+    height: 1.25rem;
     cursor: pointer;
-    margin-left: 20px;
+    margin-left: 1.25rem;
   }
   
   .head .menu_button i {
     display: block !important;
-    width: 26px;
-    height: 3px;
+    width: 1.625rem;
+    height: 0.1875rem;
     background: #fff;
     border-radius: 2px;
     transition: all 0.3s ease;
@@ -106,17 +106,17 @@
   }
 }
 
-/* 手机端导航 (< 768px) */
-@media (max-width: 767px) {
+/* 手机端导航 (< 47.94rem) */
+@media (max-width: 47.94rem) {
   .header {
-    height: 55px !important;
+    height: 3.4375rem !important;
     background-color: rgba(10, 20, 50, 0.95) !important;
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
   }
   
   .head {
-    height: 55px !important;
+    height: 3.4375rem !important;
     width: 94%;
     display: flex;
     align-items: center;
@@ -128,7 +128,7 @@
   }
   
   .head .logo img {
-    height: 28px;
+    height: 1.75rem;
   }
   
   .head .nav {
@@ -138,7 +138,7 @@
   .head .nav.nav-open {
     display: block !important;
     position: fixed !important;
-    top: 55px !important;
+    top: 3.4375rem !important;
     left: 0;
     width: 100% !important;
     background-color: rgba(18, 42, 88, 0.98) !important;
@@ -153,7 +153,7 @@
   .head .nav.nav-open ul {
     display: block !important;
     height: auto !important;
-    padding: 8px 0;
+    padding: 0.5rem 0;
   }
   
   .head .nav.nav-open ul li {
@@ -164,8 +164,8 @@
   }
   
   .head .nav.nav-open ul li > a {
-    line-height: 48px;
-    font-size: 15px;
+    line-height: 3rem;
+    font-size: 0.9375rem;
     color: #fff !important;
     display: block;
   }
@@ -174,16 +174,16 @@
     display: flex !important;
     flex-direction: column;
     justify-content: space-between;
-    width: 24px;
-    height: 18px;
+    width: 1.5rem;
+    height: 1.125rem;
     cursor: pointer;
-    margin-left: 15px;
+    margin-left: 0.9375rem;
   }
   
   .head .menu_button i {
     display: block !important;
-    width: 24px;
-    height: 2px;
+    width: 1.5rem;
+    height: 0.125rem;
     background: #fff;
     border-radius: 1px;
     transition: all 0.3s ease;
@@ -205,7 +205,7 @@
    ============================================ */
 
 /* 平板端轮播图 */
-@media (min-width: 768px) and (max-width: 1199px) {
+@media (min-width: 48rem) and (max-width: 74.94rem) {
   .banner-swiper {
     min-height: 500px;
   }
@@ -262,7 +262,7 @@
 }
 
 /* 手机端轮播图 */
-@media (max-width: 767px) {
+@media (max-width: 47.94rem) {
   .banner-swiper {
     min-height: 400px;
   }
@@ -274,22 +274,25 @@
   .banner-content {
     padding: 0 15px;
     padding-top: 50px; /* 为header留出空间 */
-    align-items: flex-start;
+    align-items: flex-end !important;
+    padding-bottom: 2rem !important;
   }
   
   .banner-text-wrapper {
     max-width: 100%;
-    padding-top: 60px;
+    padding-top: 0;
+    padding-left: 0;
+    padding-bottom: 0;
   }
   
   .banner-title {
-    font-size: 24px;
-    margin-bottom: 12px;
-    line-height: 1.4;
+    font-size: 20px !important;
+    margin-bottom: 8px;
+    line-height: 1.3;
   }
   
   .banner-subtitle {
-    font-size: 20px;
+    font-size: 16px !important;
     display: block;
     margin-top: 5px;
   }
@@ -315,7 +318,7 @@
   }
   
   .banner-swiper .swiper-pagination {
-    bottom: 15px !important;
+    bottom: 2rem !important;
     right: 15px !important;
   }
   
@@ -336,7 +339,7 @@
    ============================================ */
 
 /* 平板端瀑布流 - 2列 */
-@media (min-width: 768px) and (max-width: 1199px) {
+@media (min-width: 48rem) and (max-width: 74.94rem) {
   .masonry-tablet {
     column-count: 2;
     column-gap: 20px;
@@ -351,7 +354,7 @@
 }
 
 /* 手机端瀑布流 - 1-2列可选 */
-@media (max-width: 767px) {
+@media (max-width: 47.94rem) {
   .masonry-mobile-1 {
     column-count: 1;
     column-gap: 15px;
@@ -377,14 +380,14 @@
    使用 CSS Grid 实现
    ============================================ */
 
-@media (max-width: 1199px) {
+@media (max-width: 74.94rem) { /* ← 修改：1199px */
   .staggered-grid {
     display: grid;
     gap: 20px;
   }
 }
 
-@media (min-width: 768px) and (max-width: 1199px) {
+@media (min-width: 48rem) and (max-width: 74.94rem) {
   .staggered-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -395,7 +398,7 @@
   }
 }
 
-@media (max-width: 767px) {
+@media (max-width: 47.94rem) {
   .staggered-grid {
     grid-template-columns: 1fr;
     gap: 15px;
@@ -412,7 +415,7 @@
    ============================================ */
 
 /* 平板端容器 */
-@media (min-width: 768px) and (max-width: 1199px) {
+@media (min-width: 48rem) and (max-width: 74.94rem) {
   .container,
   .news-container,
   .products-services .container,
@@ -420,8 +423,9 @@
   .advantages-container,
   .footer-container,
   .contact-form-container {
-    padding-left: 30px !important;
-    padding-right: 30px !important;
+    width: 100% !important;
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
   }
   
   /* 标题缩放 */
@@ -434,15 +438,16 @@
 }
 
 /* 手机端容器 */
-@media (max-width: 767px) {
+@media (max-width: 47.94rem) {
   .container,
   .news-container,
   .products-services .container,
   .smart-computing .container,
   .footer-container,
   .contact-form-container {
-    padding-left: 15px !important;
-    padding-right: 15px !important;
+    width: 100% !important;
+    padding-left: 0.75rem !important;
+    padding-right: 0.75rem !important;
   }
 }
 
@@ -452,7 +457,7 @@
    ============================================ */
 
 /* ---------- News Section 新闻模块 ---------- */
-@media (min-width: 768px) and (max-width: 1199px) {
+@media (min-width: 48rem) and (max-width: 74.94rem) {
   .news-container {
     flex-direction: column;
     gap: 20px;
@@ -478,7 +483,7 @@
   }
 }
 
-@media (max-width: 767px) {
+@media (max-width: 47.94rem) {
   .news-container {
     flex-direction: column;
     gap: 15px;
@@ -521,7 +526,7 @@
 
 
 /* ---------- Smart Computing 智算产品 ---------- */
-@media (min-width: 768px) and (max-width: 1199px) {
+@media (min-width: 48rem) and (max-width: 74.94rem) {
   .smart-computing {
     padding: 80px 20px 60px;
   }
@@ -545,7 +550,7 @@
   }
 }
 
-@media (max-width: 767px) {
+@media (max-width: 47.94rem) {
   .smart-computing {
     padding: 50px 15px 40px;
   }
@@ -581,7 +586,7 @@
 
 
 /* ---------- Products Services 产品服务 ---------- */
-@media (min-width: 768px) and (max-width: 1199px) {
+@media (min-width: 48rem) and (max-width: 74.94rem) {
   .products-services {
     padding: 80px 20px 60px;
     min-height: auto;
@@ -609,7 +614,7 @@
   }
 }
 
-@media (max-width: 767px) {
+@media (max-width: 47.94rem) {
   .products-services {
     padding: 50px 15px 40px;
     min-height: auto;
@@ -656,7 +661,7 @@
 
 
 /* ---------- AI Industry AI+行业 ---------- */
-@media (min-width: 768px) and (max-width: 1199px) {
+@media (min-width: 48rem) and (max-width: 74.94rem) {
   .ai-industry {
     padding: 60px 0 0;
     min-height: auto;
@@ -685,7 +690,7 @@
   }
 }
 
-@media (max-width: 767px) {
+@media (max-width: 47.94rem) {
   .ai-industry {
     padding: 40px 0 0;
     min-height: auto;
@@ -750,7 +755,7 @@
 
 
 /* ---------- Advantages 核心优势 ---------- */
-@media (min-width: 768px) and (max-width: 1199px) {
+@media (min-width: 48rem) and (max-width: 74.94rem) {
   .advantages-section {
     padding: 50px 0;
   }
@@ -800,7 +805,7 @@
   }
 }
 
-@media (max-width: 767px) {
+@media (max-width: 47.94rem) {
   .advantages-section {
     padding: 30px 0;
   }
@@ -899,7 +904,7 @@
 
 
 /* ---------- Footer 页脚 ---------- */
-@media (min-width: 768px) and (max-width: 1199px) {
+@media (min-width: 48rem) and (max-width: 74.94rem) {
   .footer {
     padding: 100px 0;
   }
@@ -927,9 +932,10 @@
   }
 }
 
-@media (max-width: 767px) {
+@media (max-width: 47.94rem) {
   .footer {
-    padding: 60px 0;
+    padding: 0 !important;
+    margin: 0 !important;
   }
   
   .contact-form-section {
@@ -959,7 +965,7 @@
   }
   
   .footer-main {
-    padding: 40px 15px 30px;
+    padding: 40px 15px 20px;
   }
   
   /* 瀑布流布局 */
@@ -998,12 +1004,17 @@
   .contact-info li {
     font-size: 12px;
   }
+  
+  .footer-copyright {
+    padding: 12px 15px 0 !important;
+    margin: 0 !important;
+  }
 }
 
 
 /* ---------- Multimodal Model 多模态大模型 ---------- */
 /* 平板端 - 保持旋转动画，整体缩小 */
-@media (min-width: 768px) and (max-width: 1199px) {
+@media (min-width: 48rem) and (max-width: 74.94rem) {
   .section12 {
     padding: 40px 15px 30px;
     min-height: 500px;
@@ -1079,7 +1090,7 @@
     font-size: 11px !important;
     width: 200px !important;
     height: 70px !important;
-    line-height: 55px !important;
+    line-height: 3.4375rem !important;
     padding-right: 25px !important;
     background-size: contain !important;
   }
@@ -1091,56 +1102,76 @@
   }
 }
 
-/* 手机端动画 keyframes - 缩小移动范围 */
+/* 手机端多模态大模型样式 */
+/* 手机端动画关键帧 */
 @keyframes mobileAnimX {
-  0% { left: 0; }
-  100% { left: 180px; }
+  0% { left: 5px; }
+  100% { left: 250px; }
 }
 
 @keyframes mobileAnimY {
-  0% { top: 0; }
-  100% { top: 60px; }
+  0% { top: 5px; }
+  100% { top: 120px; }
 }
 
 @keyframes mobileScale {
-  0% { transform: scale(0.6); z-index: 0; }
-  50% { transform: scale(1); z-index: 3; }
-  100% { transform: scale(0.7); z-index: 0; }
+  0% { 
+    transform: scale(0.5); 
+    z-index: 0; 
+  }
+  50% { 
+    transform: scale(1); 
+    z-index: 3; 
+  }
+  100% { 
+    transform: scale(0.6); 
+    z-index: 0; 
+  }
 }
 
-/* 手机端多模态大模型 */
-@media (max-width: 767px) {
+/* 手机端样式（768px以下） */
+@media (max-width: 47.94rem) {
+  /* 区域容器 */
   .section12 {
-    padding: 20px 10px 10px !important;
-    min-height: 360px !important;
-    overflow: hidden !important;
+    padding: 40px 15px 15px !important;
+    min-height: 520px !important;
+    overflow: visible !important;
   }
   
+  /* 标题 */
   .section12 .title {
-    padding-top: 10px !important;
-    margin-bottom: 5px !important;
+    padding-top: 15px !important;
+    margin-bottom: 10px !important;
   }
   
   .section12 .title h3 {
-    font-size: 18px !important;
+    font-size: 28px !important;
+    margin-bottom: 0 !important;
   }
   
-  .kwcontainer {
-    height: 300px !important;
-    transform: rotateX(15deg) !important;
+  /* 3D容器 */
+  .section12 .kwcontainer {
+    height: 480px !important;
+    transform: rotateX(18deg) !important;
+    max-width: 100% !important;
+    padding: 0 10px !important;
+    margin: 0 auto !important;
   }
   
-  .borther {
+  /* 旋转卡片容器 - 关键：设置top为0 */
+  .section12 .conbg .borther {
     position: absolute !important;
-    display: block !important;
-    width: 260px !important;
+    width: 90% !important;
+    max-width: 450px !important;
     left: 50% !important;
-    margin-left: -130px !important;
+    margin-left: -45% !important;
+    top: 0 !important;
+    transform: none !important;
   }
   
-  .ball {
-    position: absolute !important;
-    width: 60px !important;
+  /* 能力卡片 */
+  .section12 .ball {
+    width: 85px !important;
     height: auto !important;
     animation-name: mobileAnimX, mobileAnimY, mobileScale !important;
     animation-duration: 10s, 10s, 20s !important;
@@ -1149,64 +1180,80 @@
     animation-direction: alternate !important;
   }
   
-  .ball_1 {
-    font-size: 9px !important;
-    padding-left: 14px !important;
-    background-size: 10px !important;
+  /* 卡片标题 */
+  .section12 .ball_1 {
+    font-size: 13px !important;
+    padding-left: 20px !important;
+    background-size: 15px !important;
+    background-position: 3px center !important;
   }
   
-  .ball_2 {
-    width: 60px !important;
-    padding: 5px 0 !important;
-    border-radius: 5px !important;
+  /* 卡片内容 */
+  .section12 .ball_2 {
+    width: 85px !important;
+    padding: 10px 5px !important;
+    border-radius: 6px !important;
   }
   
-  .ball_2 li {
-    font-size: 8px !important;
+  .section12 .ball_2 li {
+    font-size: 11px !important;
+    line-height: 1.6 !important;
   }
   
-  .ball_3::after {
-    bottom: -16px !important;
-    left: 20px !important;
-    width: 12px !important;
-    height: 14px !important;
+  /* 卡片连接线 */
+  .section12 .ball_3::after {
+    bottom: -22px !important;
+    left: 30px !important;
+    width: 18px !important;
+    height: 20px !important;
+    background-size: contain !important;
   }
   
-  .zp1 .hx-box li span,
-  .zp2 .hx-box li span {
-    background-size: 50% !important;
+  /* 轨道圆环 */
+  .section12 .zp1 .hx-box li span,
+  .section12 .zp2 .hx-box li span {
+    background-size: 85% !important;
   }
   
-  .yq {
-    width: 50% !important;
-    margin-left: -25% !important;
-    bottom: 15% !important;
+  /* 中心球体 */
+  .section12 .yq {
+    width: 65% !important;
+    margin-left: -32.5% !important;
+    bottom: 22% !important;
   }
   
-  .yq img {
-    width: 55% !important;
+  .section12 .yq img {
+    width: 75% !important;
   }
   
-  .dizuo {
-    width: 45% !important;
+  /* 底座 */
+  .section12 .dizuo {
+    width: 75% !important;
     bottom: -5% !important;
   }
   
-  .kaiws_dw {
-    display: none !important;
+  .section12 .dizuo img {
+    width: 100% !important;
+    max-width: 100% !important;
   }
   
-  .kaiwsj {
-    font-size: 10px !important;
-    width: 80px !important;
-    margin-left: -40px !important;
-    top: 38% !important;
+  /* 中心文字标签 */
+  .section12 .kaiwsj {
+    font-size: 15px !important;
+    width: 130px !important;
+    margin-left: -65px !important;
+    top: 43% !important;
+  }
+  
+  /* 隐藏装饰元素 */
+  .section12 .kaiws_dw {
+    display: none !important;
   }
 }
 
 
 /* ---------- FullPage Scroll 全屏滚动 ---------- */
-@media (max-width: 1199px) {
+@media (max-width: 74.94rem) { /* ← 修改：1199px */
   .fullpage-container {
     overflow-y: auto !important;
     height: auto !important;
@@ -1224,13 +1271,47 @@
   }
 }
 
-@media (max-width: 767px) {
+@media (max-width: 47.94rem) {
+  body, html {
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow-x: hidden !important;
+    width: 100%;
+    max-width: 100vw;
+  }
+
+  .fullpage-container {
+    min-height: auto !important;
+    flex: none !important;
+    display: block !important;
+    width: 100%;
+    overflow-x: hidden !important;
+  }
+
+  .fp-section {
+    flex: none !important;
+    display: block !important;
+    width: 100%;
+    min-height: auto !important;
+    position: relative !important;
+  }
+  
   .section-banner {
-    min-height: auto;
+    min-height: 60vh !important;
+    height: auto !important;
+    display: block !important;
+    position: relative !important;
+  }
+  
+  .section-banner .banner-swiper-container {
+    min-height: 60vh !important;
+    height: 60vh !important;
+    display: block !important;
   }
   
   .section-banner .banner-swiper {
-    min-height: 60vh;
+    min-height: 60vh !important;
+    height: 60vh !important;
   }
 }
 
@@ -1254,7 +1335,7 @@
 }
 
 /* 隐藏水平滚动条但保留功能 */
-@media (max-width: 767px) {
+@media (max-width: 47.94rem) {
   .cards-wrapper::-webkit-scrollbar {
     height: 4px;
   }
@@ -1275,7 +1356,7 @@
    工具类 - 响应式显示/隐藏
    ============================================ */
 
-@media (min-width: 768px) and (max-width: 1199px) {
+@media (min-width: 48rem) and (max-width: 74.94rem) {
   .hide-tablet {
     display: none !important;
   }
@@ -1284,7 +1365,7 @@
   }
 }
 
-@media (max-width: 767px) {
+@media (max-width: 47.94rem) {
   .hide-mobile {
     display: none !important;
   }
@@ -1293,7 +1374,7 @@
   }
 }
 
-@media (min-width: 1200px) {
+@media (min-width: 75rem) { /* ← 修改：1200px */
   .hide-desktop {
     display: none !important;
   }

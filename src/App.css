@@ -4,7 +4,7 @@
 /* 动画基础样式 - 初始状态 */
 .scroll-fade-in {
   opacity: 0;
-  transform: translateY(60px);
+  transform: translateY(3.75rem);
   transition: opacity 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94),
               transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
@@ -18,7 +18,7 @@
 /* 子元素依次延迟动画 */
 .scroll-fade-in-children > * {
   opacity: 0;
-  transform: translateY(40px);
+  transform: translateY(2.5rem);
   transition: opacity 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94),
               transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
@@ -38,7 +38,7 @@
 /* 从左侧滑入 */
 .scroll-fade-left {
   opacity: 0;
-  transform: translateX(-60px);
+  transform: translateX(-3.75rem);
   transition: opacity 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94),
               transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
@@ -51,7 +51,7 @@
 /* 从右侧滑入 */
 .scroll-fade-right {
   opacity: 0;
-  transform: translateX(60px);
+  transform: translateX(3.75rem);
   transition: opacity 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94),
               transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
@@ -72,6 +72,59 @@
 .scroll-fade-scale.visible {
   opacity: 1;
   transform: scale(1);
+}
+
+/* ============ 增强版：从底部浮动上来 ============ */
+/* 底部浮动 - 大距离 */
+.scroll-float-up {
+  opacity: 0;
+  transform: translateY(80px);
+  transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.scroll-float-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* 底部浮动 - 带弹性效果 */
+.scroll-bounce-up {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: opacity 0.8s ease-out,
+              transform 1.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.scroll-bounce-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* 底部浮动 + 缩放组合 */
+.scroll-float-scale {
+  opacity: 0;
+  transform: translateY(50px) scale(0.95);
+  transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.scroll-float-scale.visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* 快速浮动 - 适用于小元素 */
+.scroll-float-quick {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.scroll-float-quick.visible {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 #root {

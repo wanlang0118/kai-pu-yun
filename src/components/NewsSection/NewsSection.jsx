@@ -18,21 +18,13 @@ const NewsSection = ({ newsData }) => {
         >
           <a href={featured.link} target="_blank" rel="noopener noreferrer" className="featured-card">
             <div className="featured-image">
-              <span className="featured-text">我们期待与你的合作...</span>
+              <img src="/images/index/iicon1.png" alt="我们期待与你的合作" />
             </div>
             <div className="featured-info">
               <div className="company-name">{featured.companyName}</div>
               <div className="company-badge">{featured.badge}</div>
             </div>
           </a>
-          <div className="featured-content">
-            <h4>
-              <a href={featured.link} target="_blank" rel="noopener noreferrer">
-                {featured.title}
-              </a>
-            </h4>
-            <p>{featured.description}</p>
-          </div>
         </div>
 
         {/* 右侧新闻列表 */}

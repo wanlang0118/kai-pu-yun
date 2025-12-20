@@ -2,14 +2,16 @@
 .advantages-section {
   width: 100%;
   background: linear-gradient(180deg, #f8fafc 0%, #e8f4fc 100%);
-  padding: 80px 0;
+  padding: 5rem 0;
   flex: 1;
 }
 
 .advantages-container {
-  width: 90%;
-  max-width: 1600px;
-  margin: 0 auto;
+  width: 100%; /* ← 修改：100%宽度 */
+  max-width: none;
+  margin: 0;
+  padding: 0 1rem;
+  box-sizing: border-box;
 }
 
 /* ============ 标题区域 ============ */
@@ -20,26 +22,26 @@
 
 .header-tag {
   display: inline-block;
-  padding: 6px 20px;
+  padding: 0.375rem 1.25rem;
   background: #e8f4fd;
   color: #1976d2;
-  font-size: 14px;
-  border-radius: 20px;
-  margin-bottom: 20px;
+  font-size: 0.875rem;
+  border-radius: 1.25rem;
+  margin-bottom: 1.25rem;
 }
 
 .header-title {
   font-size: 36px;
   font-weight: bold;
   color: #1a3a5c;
-  margin: 0 0 20px 0;
+  margin: 0 0 1.25rem 0;
 }
 
 .header-desc {
-  font-size: 16px;
+  font-size: 1rem;
   color: #666;
   line-height: 1.8;
-  max-width: 700px;
+  max-width: 43.75rem;
   margin: 0 auto;
 }
 
@@ -47,14 +49,14 @@
 .features-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 30px;
-  margin-bottom: 60px;
+  gap: 1.875rem;
+  margin-bottom: 3.75rem;
 }
 
 .feature-card {
   background: #fff;
-  padding: 40px 30px;
-  border-radius: 8px;
+  padding: 2.5rem 1.875rem;
+  border-radius: 0.5rem;
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
   transition: all 0.3s ease;
 }
@@ -65,31 +67,31 @@
 }
 
 .feature-icon {
-  width: 50px;
-  height: 50px;
+  width: 3.125rem;
+  height: 3.125rem;
   background: #e8f4fd;
-  border-radius: 8px;
+  border-radius: 0.5rem;
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 20px;
+  margin-bottom: 1.25rem;
 }
 
 .feature-icon svg {
-  width: 28px;
-  height: 28px;
+  width: 1.75rem;
+  height: 1.75rem;
   color: #1976d2;
 }
 
 .feature-title {
-  font-size: 20px;
+  font-size: 1.25rem;
   font-weight: bold;
   color: #1a3a5c;
-  margin: 0 0 15px 0;
+  margin: 0 0 0.9375rem 0;
 }
 
 .feature-desc {
-  font-size: 14px;
+  font-size: 0.875rem;
   color: #666;
   line-height: 1.8;
   margin: 0;
@@ -99,14 +101,14 @@
 .stats-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 24px;
+  gap: 1.5rem;
 }
 
 .stat-item {
   text-align: center;
   padding: 30px 20px;
   background: #fff;
-  border-radius: 12px;
+  border-radius: 0.75rem;
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
   transition: all 0.3s ease;
   cursor: pointer;
@@ -126,7 +128,7 @@
   font-weight: bold;
   color: #1976d2;
   line-height: 1;
-  margin-bottom: 12px;
+  margin-bottom: 0.75rem;
   transition: transform 0.3s ease;
   display: inline-block;
 }
@@ -137,15 +139,15 @@
 }
 
 .stat-label {
-  font-size: 14px;
+  font-size: 0.875rem;
   color: #999;
 }
 
 /* ============ 响应式设计 ============ */
-@media (max-width: 992px) {
+@media (max-width: 62rem) { /* ← 修改：992px */
   .features-grid {
     grid-template-columns: 1fr;
-    gap: 20px;
+    gap: 1.25rem;
   }
   
   .stats-grid {
@@ -153,47 +155,47 @@
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 48rem) { /* ← 修改：768px */
   .advantages-section {
-    padding: 50px 0;
+    padding: 3.125rem 0;
   }
   
   .header-title {
-    font-size: 28px;
+    font-size: 1.75rem;
   }
   
   .header-desc {
-    font-size: 14px;
+    font-size: 0.875rem;
   }
   
   .feature-card {
-    padding: 30px 20px;
+    padding: 1.875rem 1.25rem;
   }
   
   .stats-grid {
-    padding: 20px;
+    padding: 1.25rem;
   }
   
   .stat-value {
-    font-size: 36px;
+    font-size: 2.25rem;
   }
   
   .stat-suffix {
-    font-size: 24px;
+    font-size: 1.5rem;
   }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 30rem) { /* ← 修改：480px */
   .stats-grid {
     grid-template-columns: repeat(2, 1fr);
-    gap: 16px;
+    gap: 1rem;
   }
   
   .stat-value {
-    font-size: 32px;
+    font-size: 2rem;
   }
   
   .stat-suffix {
-    font-size: 32px;
+    font-size: 2rem;
   }
 }

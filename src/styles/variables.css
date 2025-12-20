@@ -39,30 +39,30 @@
   --font-family-mono: "Courier New", Courier, monospace;
   
   /* 字号 */
-  --font-size-base: 16px;
-  --font-size-small: 15px;
-  --font-size-large: 18px;
+  --font-size-base: 1rem;
+  --font-size-small: 0.9375rem;
+  --font-size-large: 1.125rem;
   --font-size-h1: 3.125em;
   --font-size-h2: 2.25em;
   --font-size-h3: 1.875em;
   --font-size-h4: 1.5em;
   
-  /* 容器宽度 */
-  --container-max-width: 1400px;
-  --container-medium-width: 1200px;
+  /* 容器宽度 ← 修改：响应式容器 */
+  --container-max-width: 100%; /* 100%宽度，无最大限制 */
+  --container-medium-width: 100%;
   
   /* 间距 */
-  --spacing-xs: 5px;
-  --spacing-sm: 10px;
-  --spacing-md: 15px;
-  --spacing-lg: 20px;
-  --spacing-xl: 30px;
-  --spacing-xxl: 40px;
+  --spacing-xs: 0.3125rem;
+  --spacing-sm: 0.625rem;
+  --spacing-md: 0.9375rem;
+  --spacing-lg: 1.25rem;
+  --spacing-xl: 1.875rem;
+  --spacing-xxl: 2.5rem;
   
   /* 圆角 */
-  --border-radius-sm: 3px;
-  --border-radius-md: 5px;
-  --border-radius-lg: 10px;
+  --border-radius-sm: 0.1875rem;
+  --border-radius-md: 0.3125rem;
+  --border-radius-lg: 0.625rem;
   --border-radius-circle: 50%;
   
   /* 过渡动画 */
@@ -71,9 +71,9 @@
   --transition-slow: 0.5s;
   
   /* 阴影 */
-  --box-shadow-sm: 0 0 5px 1px rgba(112, 112, 112, 0.1);
-  --box-shadow-md: 0 0 15px rgba(0, 0, 0, 0.15);
-  --box-shadow-lg: 0 5px 15px rgba(0, 0, 0, 0.2);
+  --box-shadow-sm: 0 0 0.3125rem 0.0625rem rgba(112, 112, 112, 0.1);
+  --box-shadow-md: 0 0 0.9375rem rgba(0, 0, 0, 0.15);
+  --box-shadow-lg: 0 0.3125rem 0.9375rem rgba(0, 0, 0, 0.2);
   
   /* 层级 */
   --z-index-dropdown: 100;
@@ -84,9 +84,9 @@
   --z-index-tooltip: 600;
 }
 
-/* 响应式断点 */
-@custom-media --screen-xl (max-width: 1440px);
-@custom-media --screen-lg (max-width: 1400px);
-@custom-media --screen-md (max-width: 991px);
-@custom-media --screen-sm (max-width: 768px);
-@custom-media --screen-xs (max-width: 600px);
+/* 响应式断点 ← 修改：改用rem */
+@custom-media --screen-xl (max-width: 90rem);    /* 1440px */
+@custom-media --screen-lg (max-width: 87.5rem);  /* 1400px */
+@custom-media --screen-md (max-width: 61.94rem); /* 991px */
+@custom-media --screen-sm (max-width: 48rem);    /* 768px */
+@custom-media --screen-xs (max-width: 37.5rem);  /* 600px */

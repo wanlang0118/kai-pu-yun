@@ -69,12 +69,7 @@ function App() {
         <ProductsServices products={productsServices} />
 
 
-
-
-
-        {/* Section 4: AI+行业展示 */}
-        <AIIndustry industries={aiIndustryData} />
-        {/* Section 5: 多模态大模型能力展示 */}
+        {/* Section 4: 多模态大模型能力展示 */}
         <MultimodalModel abilities={multimodalAbilities} />
 
 

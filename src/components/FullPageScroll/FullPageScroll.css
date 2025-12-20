@@ -18,18 +18,18 @@
 
 .fp-navigation {
   position: fixed;
-  right: 30px;
+  right: 1.875rem;
   top: 50%;
   transform: translateY(-50%);
   z-index: 1000;
   display: flex;
   flex-direction: column;
-  gap: 15px;
+  gap: 0.9375rem;
 }
 
 .fp-dot {
-  width: 12px;
-  height: 12px;
+  width: 0.75rem;
+  height: 0.75rem;
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.5);
   border: 2px solid #fff;
@@ -47,8 +47,23 @@
   transform: scale(1.3);
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 64rem) { /* ← 修改：1024px */
   .fp-navigation {
     display: none;
+  }
+}
+
+@media (max-width: 47.94rem) { /* 手机端 */
+  .fullpage-container {
+    min-height: auto;
+    flex: none !important;
+    display: block !important;
+    overflow-x: hidden !important;
+  }
+  
+  .fp-section {
+    flex: none !important;
+    display: block !important;
+    min-height: auto !important;
   }
 }

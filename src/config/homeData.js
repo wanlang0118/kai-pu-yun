@@ -2,8 +2,8 @@
 export const banners = [
     {
     id: 4,
-    title: '智能体定制开发',
-    subtitle: '助力企业数字化转型',
+    title: '武汉爱敲科技有限公司',
+    subtitle: '以极致性价比解决AI落地到企业的最后一公里，可满足各类型企业定制化软硬件开发需求',
     description: [],
     image: '/images/index/1.mp4',
     link: '#',
@@ -11,8 +11,8 @@ export const banners = [
   },
   {
     id: 8,
-    title: '内容安全风控平台',
-    subtitle: '保障企业信息安全',
+    title: '服务华为、OPPO、湖北中烟等数十家龙头企业',
+    subtitle: '提供AI+机器人+定制开发全栈解决方案，覆盖工业、电力、烟草、建筑等多行业',
     description: [],
     image: '/images/index/2.mp4',
     link: '#',
@@ -20,18 +20,9 @@ export const banners = [
   },
 
   {
-    id: 9,
-    title: '湖北工业大学协同创新中心',
-    subtitle: '创新驱动，高效发展',
-    description: [],
-    image: '/images/index/3.mp4',
-    link: '#',
-    buttonText: '了解更多',
-  },
-  {
     id: 10,
-    title: '大模型智能体中台',
-    subtitle: '会思考、能决策、可进化的生产力工具',
+    title: '推出“爱敲智脑”工业多模态大模型2.0',
+    subtitle: '建设省级人工智能重点实验室，以极致性价比助力企业AI落地最后一公里',
     description: [],
     image: '/images/index/4.mp4',
     link: '#',
@@ -39,12 +30,22 @@ export const banners = [
   },
   {
     id: 2,
-    title: '多模态内容生产',
-    subtitle: '创意无限，引领智能创作时代',
+    title: '跨领域赋能政企与基建',
+    subtitle: '项目涵盖湖北省教育厅大数据平台、体育局全民健身分析、城投公司培训系统、建筑裂缝无人机检测等',
     description: [],
     image: '/images/index/5.mp4',
     link: '#',
     buttonText: '立即体验',
+  },
+  
+  {
+    id: 9,
+    title: '湖北工业大学协同创新中心',
+    subtitle: '深耕制造工业数智化，与湖北工业大学等高校战略合作，获湖北省领导现场调研认可',
+    description: [],
+    image: '/images/index/3.mp4',
+    link: '#',
+    buttonText: '了解更多',
   },
 ];
 
@@ -53,7 +54,7 @@ export const newsData = {
   featured: {
     image: '/public/images/index/s6_logo_foryou.jpg',
     companyName: '武汉爱敲科技有限公司',
-    badge: '工业和信息业发展',
+    badge: '',
     title: '爱敲科技通过国家级专精特新"小巨人"企业复核',
     description: '爱敲科技有通过国家级专精检测',
     link: '#',
@@ -62,22 +63,22 @@ export const newsData = {
     {
       day: '01',
       month: '2025-12',
-      title: '发布“爱敲智脑”工业多模态大模型 2.0',
-      description: '参数量突破百亿，在复杂工业场景下的缺陷检测准确率提升至 99.8%',
+      title: '省市区领导调研，肯定公司 AI 实力',
+      description: '武汉洪山区区长亲临公司办公现场调研，与公司创始人深入交流',
       link: '#',
     },
     {
-      day: '01',
+      day: '02',
       month: '2025-12',
       title: '获批建设“省级人工智能重点实验室”',
-      description: '联合湖北工业大学，深化产教融合，打造中部地区AI技术研发高地',
+      description: '协办湖北省第二届人工智能论坛，助推省级AI行业交流与技术生态构',
       link: '#',
     },
     {
-      day: '28',
+      day: '03',
       month: '2024-11',
       title: '赋能制造业，签约多家规上企业',
-      description: '凭借自研的 CV 视觉算法，在全国人工智能创新应用大赛中斩获头筹',
+      description: '以工业AI与大模型技术深度赋能制造业，已成功签约多家上市公司与行业龙头',
       link: '#',
     },
   ],
@@ -116,10 +117,10 @@ export const multimodalAbilities = [
 export const productsServices = [
   { 
     code: 'kwdt', 
-    name: '智能体开发', 
+    name: '企业AI定制化开发', 
     icon: '/images/index/icon_zh_01.png',
-    title: '智能体开发',
-    description: '基于先进AI技术，为企业定制开发智能客服、智能办公、智能营销等各类智能体，提升企业运营效率。',
+    title: '企业AI定制化开发',
+    description: '基于先进AI技术，为企业定制开发智能客服、智能办公、智能营销等各类智能体，提升企业运营效率',
     image: '/images/index/icon_nr.png',
     link: '#',
   },
@@ -134,19 +135,19 @@ export const productsServices = [
   },
   { 
     code: 'aigc', 
-    name: '数据分析平台', 
+    name: '大数据平台开发', 
     icon: '/images/index/icon_zh_03.png',
-    title: '数据分析平台',
+    title: '大数据平台开发',
     description: '构建企业级数据分析平台，整合多源数据，提供数据可视化、智能分析和决策支持，助力企业数据驱动决策。',
     image: '/images/index/icon_jmz.png',
     link: '#',
   },
   { 
     code: 'xndc', 
-    name: '虚拟电厂智慧调控平台', 
+    name: '网站、APP、小程序开发', 
     icon: '/images/index/icon_zh_04.png',
-    title: '虚拟电厂智慧调控平台',
-    description: '平台具备资源聚合、监测告警、预测分析、市场交易、调控运营和运营管理等功能，可满足电网企业、新能源发电企业、售电公司以及用电单位等能源行业客户的多样化管理需求。',
+    title: '网站、APP、小程序开发',
+    description: '专注于为客户提供高质量的网站、APP及小程序开发服务。我们的平台不仅支持资源聚合、监测告警、预测分析等功能，还能满足市场交易、调控运营及运营管理等多样化需求',
     image: '/images/index/icon_dc.png',
     link: '#',
   },
@@ -192,7 +193,7 @@ export const aiIndustryData = [
 ];
 
 // 导航菜单数据 - sectionIndex 对应 FullPageScroll 中的 section 索引
-// 0: 首页轮播+新闻, 1: 核心优势, 2: 多模态大模型, 3: 产品与服务, 4: 成功案例, 5: 页脚
+// 0: 首页轮播+新闻, 1: 核心优势, 2: 产品与服务, 3: 多模态大模型, 4: 页脚
 export const navigationMenu = [
 
   { 
@@ -213,16 +214,17 @@ export const navigationMenu = [
     link: '#',
     sectionIndex: 2,
   },
-  { 
-    id: 'solutions', 
-    name: '客户案例', 
-    sectionIndex: 3,
-    link: '#',
-  },
+
   { 
     id: 'news', 
     name: '多模态大模型', 
     link: '#',
+    sectionIndex: 3,
+  },
+    { 
+    id: 'solutions', 
+    name: '联系我们', 
     sectionIndex: 4,
+    link: '#',
   },
 ];

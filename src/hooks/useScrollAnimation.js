@@ -11,14 +11,14 @@ import { useEffect, useRef, useState } from 'react';
  * @param {Object} options - 配置选项
  * @param {number} options.threshold - 元素可见比例阈值 (0-1)，默认 0.1
  * @param {string} options.rootMargin - 根元素边距，默认 '0px'
- * @param {boolean} options.triggerOnce - 是否只触发一次，默认 true
+ * @param {boolean} options.triggerOnce - 是否只触发一次，默认 false（每次滚动都触发）
  * @returns {Object} { ref, isVisible } - ref 绑定到目标元素，isVisible 表示是否可见
  */
 const useScrollAnimation = (options = {}) => {
   const {
     threshold = 0.1,
     rootMargin = '0px 0px -50px 0px',
-    triggerOnce = true,
+    triggerOnce = false,  // 改为 false，每次滚动都触发
   } = options;
 
   const ref = useRef(null);
