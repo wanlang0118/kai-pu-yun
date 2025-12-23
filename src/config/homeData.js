@@ -2,7 +2,7 @@
 export const banners = [
     {
     id: 4,
-    title: '武汉爱敲科技有限公司',
+    title: '为企业定制化开发软硬件',
     subtitle: '以极致性价比解决AI落地到企业的最后一公里，可满足各类型企业定制化软硬件开发需求',
     description: [],
     image: '/images/index/1.mp4',
@@ -53,7 +53,7 @@ export const banners = [
 export const newsData = {
   featured: {
     image: '/public/images/index/s6_logo_foryou.jpg',
-    companyName: '武汉爱敲科技有限公司',
+    companyName: '中国青年科技创新"揭榜挂帅"擂台赛',
     badge: '',
     title: '爱敲科技通过国家级专精特新"小巨人"企业复核',
     description: '爱敲科技有通过国家级专精检测',

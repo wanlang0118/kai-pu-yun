@@ -41,7 +41,7 @@ const features = [
 
 // 统计数据
 const stats = [
-  { id: 1, value: '90', suffix: '', label: '硕博学历占比' },
+  { id: 1, value: '90', suffix: '%', label: '硕博学历占比' },
   { id: 2, value: '30', suffix: '+', label: '行业龙头合作' },
   { id: 3, value: '70', suffix: '+', label: '成功案例' },
   { id: 4, value: '100', suffix: '', label: '客户满意度' },
