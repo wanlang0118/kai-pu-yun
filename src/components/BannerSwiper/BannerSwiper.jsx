@@ -51,6 +51,7 @@ const BannerSwiper = ({ banners }) => {
       style={{ width: '100%', height: '100%', minHeight: '60vh' }}
     >
       {/* ============ 遍历渲染轮播幻灯片 ============ */}
+      {/* ============ 遍历渲染轮播幻灯片 ============ */}
       {banners.map((banner) => {
         // 判断是否为视频文件
         const isVideo = /\.(mp4|webm|ogg)$/i.test(banner.image);
@@ -59,18 +60,30 @@ const BannerSwiper = ({ banners }) => {
         <SwiperSlide key={banner.id}>
           {/* 幻灯片容器 */}
           <div 
-            className="banner-slide" 
-            style={!isVideo ? { backgroundImage: `url(${banner.image})` } : {}}
+          className="banner-slide" 
+          style={{ 
+            backgroundImage: `url(${isVideo ? (banner.poster || banner.image) : banner.image})` 
+          }}
           >
+            
             {/* 视频背景 */}
             {isVideo && (
               <video
                 className="banner-video"
                 src={banner.image}
+                
+                // ============ 核心修改开始 ============
+                poster={banner.poster} // 关键：这里绑定封面图
+                preload="metadata"     // 建议：只预加载元数据，或者 'auto'
+                // ============ 核心修改结束 ============
+
                 autoPlay
                 muted
                 loop
                 playsInline
+                
+                // 样式补丁：确保视频覆盖模式正确，防止封面图和视频比例不一致导致的跳动
+                style={{ objectFit: 'cover', width: '100%', height: '100%' }}
               />
             )}
             {/* 内容区域 - 包含文字和按钮 */}
@@ -87,6 +100,7 @@ const BannerSwiper = ({ banners }) => {
                     </>
                   )}
                 </h2>
+
 
                 {/* 描述标签列表（可选） */}
                 {banner.description.length > 0 && (

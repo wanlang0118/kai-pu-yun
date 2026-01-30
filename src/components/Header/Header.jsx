@@ -54,7 +54,7 @@ const Header = () => {
     <div className="header">
       <div className="head flex theme_white">
         <a href="/" className="logo">
-          <img src="/images/index/logo.png" alt="logo" style={{ height: '36px', marginRight: '10px', verticalAlign: 'middle' }} />
+          
           <span className="white" style={{ color: '#fff', fontSize: '18px', fontWeight: 'bold' }}>武汉爱敲科技有限公司</span>
           <span className="default" style={{ color: '#2b5db3', fontSize: '18px', fontWeight: 'bold' }}>武汉爱敲科技有限公司</span>
         </a>
